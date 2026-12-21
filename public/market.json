@@ -1,0 +1,2476 @@
+{
+ "Cu": {
+  "source": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+  "daily": [
+   {
+    "date": "2026-08-14",
+    "cash": 14545.0,
+    "three": 14134.0,
+    "stock": 204975.0
+   },
+   {
+    "date": "2026-08-17",
+    "cash": 14850.0,
+    "three": 14315.0,
+    "stock": 207825.0
+   },
+   {
+    "date": "2026-08-18",
+    "cash": 14335.0,
+    "three": 14080.0,
+    "stock": 223550.0
+   },
+   {
+    "date": "2026-08-19",
+    "cash": 14180.0,
+    "three": 13890.0,
+    "stock": 235975.0
+   },
+   {
+    "date": "2026-08-20",
+    "cash": 14170.0,
+    "three": 13970.5,
+    "stock": 239925.0
+   },
+   {
+    "date": "2026-08-21",
+    "cash": 14291.0,
+    "three": 14235.0,
+    "stock": 238575.0
+   },
+   {
+    "date": "2026-08-24",
+    "cash": 14344.0,
+    "three": 14245.0,
+    "stock": 240250.0
+   },
+   {
+    "date": "2026-08-25",
+    "cash": 14425.0,
+    "three": 14298.0,
+    "stock": 238725.0
+   },
+   {
+    "date": "2026-08-26",
+    "cash": 14525.0,
+    "three": 14336.0,
+    "stock": 237475.0
+   },
+   {
+    "date": "2026-08-27",
+    "cash": 14490.0,
+    "three": 14236.0,
+    "stock": 235575.0
+   },
+   {
+    "date": "2026-08-28",
+    "cash": 14535.0,
+    "three": 14370.0,
+    "stock": 234275.0
+   },
+   {
+    "date": "2026-09-01",
+    "cash": 14395.5,
+    "three": 14215.0,
+    "stock": 233500.0
+   },
+   {
+    "date": "2026-09-02",
+    "cash": 14355.0,
+    "three": 14227.0,
+    "stock": 233850.0
+   },
+   {
+    "date": "2026-09-03",
+    "cash": 14359.0,
+    "three": 14275.0,
+    "stock": 234650.0
+   },
+   {
+    "date": "2026-09-04",
+    "cash": 14371.0,
+    "three": 14365.0,
+    "stock": 234175.0
+   },
+   {
+    "date": "2026-09-07",
+    "cash": 14540.0,
+    "three": 14448.0,
+    "stock": 236475.0
+   },
+   {
+    "date": "2026-09-08",
+    "cash": 14737.0,
+    "three": 14705.0,
+    "stock": 237725.0
+   },
+   {
+    "date": "2026-09-09",
+    "cash": 14672.0,
+    "three": 14632.0,
+    "stock": 235825.0
+   },
+   {
+    "date": "2026-09-10",
+    "cash": 14390.0,
+    "three": 14371.0,
+    "stock": 234750.0
+   },
+   {
+    "date": "2026-09-11",
+    "cash": 14238.5,
+    "three": 14233.0,
+    "stock": 234475.0
+   },
+   {
+    "date": "2026-09-14",
+    "cash": 14044.0,
+    "three": 14065.5,
+    "stock": 242900.0
+   },
+   {
+    "date": "2026-09-15",
+    "cash": 14045.0,
+    "three": 14077.0,
+    "stock": 249225.0
+   },
+   {
+    "date": "2026-09-16",
+    "cash": 14227.0,
+    "three": 14232.0,
+    "stock": 254150.0
+   },
+   {
+    "date": "2026-09-17",
+    "cash": 14400.5,
+    "three": 14409.0,
+    "stock": 255900.0
+   },
+   {
+    "date": "2026-09-18",
+    "cash": 14529.0,
+    "three": 14515.0,
+    "stock": 255100.0
+   },
+   {
+    "date": "2026-09-21",
+    "cash": 14788.0,
+    "three": 14730.0,
+    "stock": 255875.0
+   },
+   {
+    "date": "2026-09-22",
+    "cash": 14797.0,
+    "three": 14760.0,
+    "stock": 254250.0
+   },
+   {
+    "date": "2026-09-23",
+    "cash": 14735.0,
+    "three": 14658.0,
+    "stock": 252500.0
+   },
+   {
+    "date": "2026-09-24",
+    "cash": 14765.0,
+    "three": 14640.0,
+    "stock": 251175.0
+   },
+   {
+    "date": "2026-09-25",
+    "cash": 14740.0,
+    "three": 14647.0,
+    "stock": 251500.0
+   },
+   {
+    "date": "2026-09-28",
+    "cash": 14544.5,
+    "three": 14455.0,
+    "stock": 251350.0
+   },
+   {
+    "date": "2026-09-29",
+    "cash": 14474.5,
+    "three": 14448.0,
+    "stock": 250475.0
+   },
+   {
+    "date": "2026-09-30",
+    "cash": 14487.0,
+    "three": 14455.0,
+    "stock": 249400.0
+   },
+   {
+    "date": "2026-10-01",
+    "cash": 14335.0,
+    "three": 14290.0,
+    "stock": 248075.0
+   },
+   {
+    "date": "2026-10-02",
+    "cash": 14355.0,
+    "three": 14320.0,
+    "stock": 248650.0
+   },
+   {
+    "date": "2026-10-05",
+    "cash": 14430.0,
+    "three": 14366.0,
+    "stock": 244900.0
+   },
+   {
+    "date": "2026-10-06",
+    "cash": 14505.0,
+    "three": 14434.0,
+    "stock": 242975.0
+   },
+   {
+    "date": "2026-10-07",
+    "cash": 14510.0,
+    "three": 14422.0,
+    "stock": 239875.0
+   },
+   {
+    "date": "2026-10-08",
+    "cash": 14526.0,
+    "three": 14417.0,
+    "stock": 235225.0
+   },
+   {
+    "date": "2026-10-09",
+    "cash": 14689.0,
+    "three": 14570.0,
+    "stock": 233025.0
+   },
+   {
+    "date": "2026-10-12",
+    "cash": 14822.0,
+    "three": 14657.5,
+    "stock": 231275.0
+   },
+   {
+    "date": "2026-10-13",
+    "cash": 14741.0,
+    "three": 14625.5,
+    "stock": 229650.0
+   },
+   {
+    "date": "2026-10-14",
+    "cash": 14751.0,
+    "three": 14635.0,
+    "stock": 228000.0
+   },
+   {
+    "date": "2026-10-15",
+    "cash": 14539.0,
+    "three": 14362.0,
+    "stock": 226600.0
+   },
+   {
+    "date": "2026-10-16",
+    "cash": 14595.0,
+    "three": 14485.0,
+    "stock": 225425.0
+   },
+   {
+    "date": "2026-10-19",
+    "cash": 14496.0,
+    "three": 14378.0,
+    "stock": 232175.0
+   },
+   {
+    "date": "2026-10-20",
+    "cash": 14540.0,
+    "three": 14357.0,
+    "stock": 233800.0
+   },
+   {
+    "date": "2026-10-21",
+    "cash": 14441.0,
+    "three": 14315.0,
+    "stock": 245275.0
+   },
+   {
+    "date": "2026-10-22",
+    "cash": 14215.0,
+    "three": 14096.0,
+    "stock": 272950.0
+   },
+   {
+    "date": "2026-10-23",
+    "cash": 14415.0,
+    "three": 14270.0,
+    "stock": 273750.0
+   },
+   {
+    "date": "2026-10-26",
+    "cash": 14500.0,
+    "three": 14332.0,
+    "stock": 272975.0
+   },
+   {
+    "date": "2026-10-27",
+    "cash": 14625.0,
+    "three": 14435.0,
+    "stock": 272725.0
+   },
+   {
+    "date": "2026-10-28",
+    "cash": 14675.5,
+    "three": 14484.0,
+    "stock": 271450.0
+   },
+   {
+    "date": "2026-10-29",
+    "cash": 14560.0,
+    "three": 14350.0,
+    "stock": 272200.0
+   },
+   {
+    "date": "2026-10-30",
+    "cash": 14449.0,
+    "three": 14250.0,
+    "stock": 274000.0
+   },
+   {
+    "date": "2026-11-02",
+    "cash": 14380.0,
+    "three": 14242.0,
+    "stock": 293775.0
+   },
+   {
+    "date": "2026-11-03",
+    "cash": 14110.5,
+    "three": 14001.0,
+    "stock": 309650.0
+   },
+   {
+    "date": "2026-11-04",
+    "cash": 14201.0,
+    "three": 14095.0,
+    "stock": 312250.0
+   },
+   {
+    "date": "2026-11-05",
+    "cash": 14110.0,
+    "three": 14030.0,
+    "stock": 318675.0
+   },
+   {
+    "date": "2026-11-06",
+    "cash": 13955.0,
+    "three": 13780.0,
+    "stock": 316675.0
+   },
+   {
+    "date": "2026-11-09",
+    "cash": 14030.0,
+    "three": 13855.0,
+    "stock": 317400.0
+   },
+   {
+    "date": "2026-11-10",
+    "cash": 13992.0,
+    "three": 13830.0,
+    "stock": 316625.0
+   },
+   {
+    "date": "2026-11-11",
+    "cash": 13875.5,
+    "three": 13795.0,
+    "stock": 319675.0
+   },
+   {
+    "date": "2026-11-12",
+    "cash": 13712.0,
+    "three": 13655.0,
+    "stock": 328600.0
+   },
+   {
+    "date": "2026-11-13",
+    "cash": 13610.0,
+    "three": 13545.0,
+    "stock": 329100.0
+   },
+   {
+    "date": "2026-11-16",
+    "cash": 13375.0,
+    "three": 13305.0,
+    "stock": 327475.0
+   },
+   {
+    "date": "2026-11-17",
+    "cash": 13225.5,
+    "three": 13211.0,
+    "stock": 327600.0
+   },
+   {
+    "date": "2026-11-18",
+    "cash": 12750.0,
+    "three": 12773.5,
+    "stock": 327400.0
+   },
+   {
+    "date": "2026-11-19",
+    "cash": 12570.0,
+    "three": 12555.0,
+    "stock": 327525.0
+   },
+   {
+    "date": "2026-11-20",
+    "cash": 12230.5,
+    "three": 12237.0,
+    "stock": 332025.0
+   },
+   {
+    "date": "2026-11-23",
+    "cash": 12165.0,
+    "three": 12170.0,
+    "stock": 330975.0
+   },
+   {
+    "date": "2026-11-24",
+    "cash": 12035.0,
+    "three": 12055.0,
+    "stock": 337825.0
+   },
+   {
+    "date": "2026-11-25",
+    "cash": 11703.0,
+    "three": 11758.0,
+    "stock": 336750.0
+   },
+   {
+    "date": "2026-11-26",
+    "cash": 11965.0,
+    "three": 11960.0,
+    "stock": 337925.0
+   },
+   {
+    "date": "2026-11-27",
+    "cash": 12311.5,
+    "three": 12330.0,
+    "stock": 338325.0
+   },
+   {
+    "date": "2026-11-30",
+    "cash": 12177.0,
+    "three": 12173.0,
+    "stock": 346175.0
+   },
+   {
+    "date": "2026-12-01",
+    "cash": 12292.0,
+    "three": 12310.0,
+    "stock": 352275.0
+   },
+   {
+    "date": "2026-12-02",
+    "cash": 12296.5,
+    "three": 12330.0,
+    "stock": 352375.0
+   },
+   {
+    "date": "2026-12-03",
+    "cash": 12276.5,
+    "three": 12322.0,
+    "stock": 347525.0
+   },
+   {
+    "date": "2026-12-04",
+    "cash": 12106.5,
+    "three": 12175.0,
+    "stock": 343825.0
+   },
+   {
+    "date": "2026-12-07",
+    "cash": 12075.5,
+    "three": 12145.0,
+    "stock": 340650.0
+   },
+   {
+    "date": "2026-12-08",
+    "cash": 12095.5,
+    "three": 12160.0,
+    "stock": 338925.0
+   },
+   {
+    "date": "2026-12-09",
+    "cash": 12195.0,
+    "three": 12265.0,
+    "stock": 336525.0
+   },
+   {
+    "date": "2026-12-10",
+    "cash": 12270.0,
+    "three": 12291.0,
+    "stock": 331075.0
+   },
+   {
+    "date": "2026-12-11",
+    "cash": 12007.0,
+    "three": 12055.5,
+    "stock": 332850.0
+   },
+   {
+    "date": "2026-12-14",
+    "cash": 11696.0,
+    "three": 11758.0,
+    "stock": 334325.0
+   },
+   {
+    "date": "2026-12-15",
+    "cash": 11510.5,
+    "three": 11580.0,
+    "stock": 338250.0
+   },
+   {
+    "date": "2026-12-16",
+    "cash": 11637.0,
+    "three": 11700.0,
+    "stock": 341700.0
+   },
+   {
+    "date": "2026-12-17",
+    "cash": 11892.5,
+    "three": 11962.0,
+    "stock": 340950.0
+   },
+   {
+    "date": "2026-12-18",
+    "cash": 11866.0,
+    "three": 11920.0,
+    "stock": 345150.0
+   }
+  ],
+  "news": [
+   {
+    "title": "Copper climbs above $12,000 as Chile orders halt at Los Bronces mine",
+    "source": "Business Recorder",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6YW04UTZWVUFteEdYWlptVUdMNTZBdzJkTV9pTGNIQm5CQWFYdUdzbXlwNlFSNVRPOEN0TjRkY3FPRmpDUkdTa3V4Wko1dzF0eHp3elV30gFWQVVfeXFMUHphbThRNlZVQW14R1haWm1VR0w1NkF3MmRNX2lMY0hCbkJBYVh1R3NteXA2UVI1VE84Q3RONGRjcU9GakNSR1NrdXhaSjV3MXR4end6VXc?oc=5",
+    "time": "2026-12-21T14:19+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME copper may rise into $12,369-$12,563 range",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYW1fd0Z4QzQyeWNmNWxYel96TUdNMkVheXE5OVRmZDRCNU51Z0t3T1VzMzVLeVI4M0tlU0hQdEVUTlYwajI5eDg5Mm1OV3htNS1hYzdKXzY1bHc3aDFSTmZjYUhtM2R1bkxaT2ROcDdfcC1jeTZOMVZBR0FMOXN3aWZGQkZFNEdENFpfWkp1bWNQTjB5WHRjWVEwVFNVeDEyTnhySUNCeGxwbFVCR0xZY2xCUW8?oc=5",
+    "time": "2026-12-21T11:36+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Copper Day-13 Dec '26 Futures Price History",
+    "source": "Barchart.com",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBobTlVdzBacEF2ZFRGd1lleEtlZzNYcklEU1I3MUxybllsLUFTRWxhQm9jN1VnejBxdVpNcjBVT2lkbW1sOVdvTnFMZmxQN1I4VjhWelZQY0h4T21xejVOWlpKTWxrNXppMUtHOWg3VS04RWNKSTdmRXJvZw?oc=5",
+    "time": "2026-12-19T13:07+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Giá đồng tăng cao kỷ lục vì lo ngại Mỹ áp thuế",
+    "source": "Znews",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMGw4ODBYQmFUOEFaR2JRSEE2b2NWOXZZeEFXZ21zNFNCYXdqQk1EVF83MTBtTDc5Y0FrdFlrY1FpNjdEZU1JTEowenhNbmx6TUVvemR0aGhaMGpMUkJURFd3bWc0OEtoRWRSTHREUnU4RlZsTlZ5RFdpNHdJVU5MOFhNUkl2ZDA?oc=5",
+    "time": "2026-12-19T06:50+07:00",
+    "lang": "vi"
+   },
+   {
+    "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+    "source": "CNBC",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54amNMa0poY1ZabTBKcnkxQVlFOUJkdzhPdFdRMHNZVlp5bUE1SjhpSGZONzYyUjN1QkxGcWJzYWdSWXh5X2dwS2owYWVyV2ZlNmFRQUpud1JZQjN5MURxS241aVRrbXY3X1HSAW9BVV95cUxPc21vOGVDMXdDSDNoVnlhSGpIZk1jRWZOajAwV0tiZUlsS05yZVpCZHNoREVQSnc5bDZOclJOTWJqU1VqZXZyeG40dEhrcjUzdThUVFhuM3dIaDJBY1hhZGp2d253Zk5EVlJtQ0t1Yk0?oc=5",
+    "time": "2026-12-18T21:16+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Giá đồng giữ ở mức US$11.970, triển vọng AI hỗ trợ nhu cầu",
+    "source": "IDNFinancials",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNakItYUM5RjZTTzdJRzY2cEFUVy1mcWJ5alNVM25EWGFUcmExcHJmWnNpSWJZZ1NJN1ZrY2hGcEszMGo2MUdQeXNleXMxbGJKeTRmM3lGa0k4RlFlRm4xRnVKUnZOU0NEYlpWYzBVemt0Y05XYUhVQzVHQ0h2R3VueTFpRVRiQ2wwbV9FMjZLMnFFaEdwNTE5ckpOWkU5TmlIcktKdWhSRXFVanE0V3JIV05fR0JkWGoxSm5NMmF6WHNPZWdTOXZsRGlMQ3hETnpKQzhDV0pheGN2ZzQ1aUVvVTNob3l5TU9mXzZDTWZnMkxlZDhwTXp2Y0RraVlSS1l2RHFFanlERFo0Y2J0WFg0?oc=5",
+    "time": "2026-12-18T16:40+07:00",
+    "lang": "vi"
+   },
+   {
+    "title": "LME Copper Monthly Average Apr '27 Futures Chart",
+    "source": "Barchart.com",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nU044ejd1OGw2QkJ5aU9GMWwyTUllSTh3ODZlazVUYTQzVVQ1UEZGZHZYR2Z6QUFORGF0cjZiZDF4a3BYU19lanhjTVVBUWRidWhMM05LTHI2YlRrV1hsLVJXR2FYU1BDRUFfcWFjRTQyQQ?oc=5",
+    "time": "2026-12-18T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper drifts lower in London but set to end week flat",
+    "source": "Business Recorder",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QSUhjRi1NRnhpMmxMdzZjMHJkbWJLbUF5T0hKdlVXTzBCU1pzbmJrSDJwSzFFUUhib2dhT0x2Rk5iMEluX0dsd1JWN28zUjZvLWhGbXFB0gFWQVVfeXFMTlBJSGNGLU1GeGkybEx3NmMwcmRtYkttQXlPSEp2VVdPMEJTWnNuYmtIMnBLMUVRSGJvZ2FPTHZGTmIwSW5fR2x3UlY3bzNSNm8taEZtcUE?oc=5",
+    "time": "2026-12-18T13:15+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper price surges back above $12,000 as short sellers retreat",
+    "source": "Mining.com",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTFdaTl9RTGFXZnpkUHpiVmpjcEFnakFON3BQVHhLU1FsLUktemhrV1YyUE1FV0VkQ29laVZ0a296YXZycVdISk1DQml3TUVqWmVNM2hkSDRMU1I0RFFoLVRZZTlKLVk2ckVtSVhQZ0tmc3NLRlFRc2dibFYwY2pqaEQxVFpNcXJIeUU0LWp3?oc=5",
+    "time": "2026-12-18T06:19+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper Extends Rebound as Rally in Tech Stocks Bolsters Demand",
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGxBYWVMMXZDX3FGOFRheDFJRnZaZEdRRDZZTGNJb1hlRFlzTzdDZDhpdm5EUE1VTEVONzViaWJraThYLXRuVzQ3M1diMHY0eWJ3ZGVSdlZpcmRBS0lianF6aXpnX2hzS2RSb3hzMjAtVDB1M3FpUllKSVRsS3pUVlFaQnY1VGNrWmRBZi15QVNEeTZBZEJpYUYtRHp2cVVwUFVnZTNzZkRMdlVFLU4wS3lDdw?oc=5",
+    "time": "2026-12-18T02:09+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Copper Hits a Three-Week High as Risk Appetite Returns and Supply Concerns Stay in Focus",
+    "source": "kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1JVSktTLWVvQUZmakpzMUpxVkNjcjZaZzc2NUE1TXhRSVc2Y0UtZ0hoVXRBZlR4MDhBYTdqbHFWVjJQZ0tWTnJTRm5tdU5Pbm1tN1M2ZXVkVm1RU200WDRvZkdEQlZSRmU5MzRiTDZvWktWRWlUQkJRQlJyZW9iakxodzFsaVJ0SGF5OW00ajBIMms2clpwS2d3SlQwUGlrUmxpOW9oVVBBdDdkNjhtV3IwUXNNTWVpMWI3Y29sSDJMOWVtLWI4OA?oc=5",
+    "time": "2026-12-17T23:15+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Metals Face a Divergent Year-End as Copper Strength Contrasts with Aluminium Weakness",
+    "source": "kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMHNOeTdqMDBpS2g5a0lSSGtGME1MYnMzUTZRa3EyZkJPWWxLSUFhMEQzNWVOekxuRnpya1pHSjFRck5aODl3dktZYUwyRVFZQWZVWjFwSEJpNTA4cWVxTTQxUVVTUjV1OElpalpqOTdyY0pyR3dLUGwxQTVqdEdXcFR1V09Pd1BGcVQxbFNiR01wdmlmT3dMQUhLS0hubks5VlJuOERXQm9KZFRNYXozbFhrZE1VeEI2N0xGWXJVM0hDc1ZE?oc=5",
+    "time": "2026-12-17T23:15+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "India: Domestic copper cathode prices fall as LME weakens; Overseas premiums remain elevated",
+    "source": "BigMint",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTUo3bkl1RVRWNVVqTWRGMkpZMGFVSWhFSDJFcHVxYW44YUdsMG42cF9XdWJNZlI1ejlqcVlCbGUzbXQ1M08yY01ROEVQNXB2TGNxWERVTVgzTFBOeEFrM01Sa1ZOSFdmUDVFWl9EeWx2VE85SHBKSm1ZcmdKUWVrR2RNbXU0UlRmS1hFc20wSlhHTWplTkVBR0J0X1RhSy1Fb05iUlgwSzdiVjVVc3NCbjNYVjBta1ZZQzM5aDdrTnBnei0xRng0bUJ6aTdVcDNJdmc?oc=5",
+    "time": "2026-12-17T20:35+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Giá đồng phục hồi 2,4% nhờ nhu cầu từ ngành AI",
+    "source": "IDNFinancials",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ3hOLXhhS1FNd0QzVFdhX0FYVTNKSmkzbzhiVVpGZm5IOUM4ekpTcWlaU1JLN01LNW92cGlqM08yZENsSlRRTmlpOHhNazl4dUZsT2wxZU1hUWVjZlFkVlVybnBrOVh6UGZ4RFhDN3ZsMkw3Q3lldVhCOXFxbXdWVlpIMlZ1dTlhUFNRMVBGcFNMS3R4bkFWR1JDRzltb1YwRzhSTWs0VTlpTDJJUnBuMHgzRzRNOXNvWEt1d3VuV2hxU2E3YVJDTk9DZWs3bGh4SC1HVWJLZUVRbERYWVpQRkFpcm9ldTA?oc=5",
+    "time": "2026-12-17T14:20+07:00",
+    "lang": "vi"
+   },
+   {
+    "title": "Copper hits 20-day high as equities rally",
+    "source": "Business Recorder",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mNzdwaVdxbFNrbzJIUzh5bldydXpBc2NUenNaeXp0alJiZXZnNEtfbVJjV0pwVEc4b29RV29JNHRlU2lUVjVsVE5ZX29YclpUb0tKdURR0gFWQVVfeXFMT2Y3N3BpV3FsU2tvMkhTOHluV3J1ekFzY1R6c1p5enRqUmJldmc0S19tUmNXSnBURzhvb1FXb0k0dGVTaVRWNWxUTllfb1hyWlRvS0p1RFE?oc=5",
+    "time": "2026-12-17T11:44+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Fed-Driven Copper Selloff Leaves Mines Holding Pricing Power Over Smelters",
+    "source": "Crux Investor",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVBHSDkwMjFwTi1lVjBfODZrRjZRcVpwZUIwd3RzZ2JmR1FWR0kwNU1YSGtLa3lnd1dOZ1JMZS1qWlhQZHk0ZURqc19fTkdYV2I1bGo5YUVzUllKQjBsMk9FVGJsd1h3clp0bk1Td2t3d3UtelBQenhIejQ5YWR2NHFtUEtVWlQ5OGhLTmo3Z1Z2Qldab3kzN1RuOFZySkxnMjVKZnRhTFlsQXViYUE?oc=5",
+    "time": "2026-12-16T15:43+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper Base Price Falls to ¥1.96 Million, Lowest in Nine Months; AI Trade Correction Hits Nonferrous Stocks",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE90QnpJU3djUFpiTnNwd09rNS1ETE9tVGd1SmMtcXRBZ190QjI4WDdzUDVpWDRteHFpTE82cjNNcHRMY01QRXZjOGNUaWJzZHkxVmp1bHM4RmVDMmd6RWNCM1YwdFB1MURRUXhHUGhlMnJvYkVVelE?oc=5",
+    "time": "2026-12-16T07:05+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper Slides As The Dollar Firms And AI Doubts Creep In",
+    "source": "Finimize",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOERHMWJndERTSzFjNXVNMHBjUUowV1U3SGRNSWVScHBReGNCODRtcnBnTkpNMWZxN2N0SFVsUGt1ZVZXZEttT2hrdzFZNUlGVDdEY3VxdUtmOURZTFU3d0NGMGx2MGFISnZldTVrU1hSRjUtdnJTQnBWUUpMd3hUaVNENldtNEE?oc=5",
+    "time": "2026-12-15T19:25+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper Hits A 1-Year Low As Tech Shares Slide Again",
+    "source": "Finimize",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNEhSMm9ka1hPNUltWW0za3FPSVhZMVFPNDR1dGF6cG5zcXlYZklzaWlKYVprYU5GMk5yVmxrOVg1NS1XMmlmSFdVZVpjMVFiZ2RrT1hBZU9NQUFCWlRMUUt5dXg3U1dJejRMcWZLM1VreXRjdjVBWXNzWU1ZYjA4U21ra3liNGs?oc=5",
+    "time": "2026-12-15T19:22+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "AI Investment Boom Cools, Fed Hawkish Signals Weigh as Copper Prices Fall to One-Year Low",
+    "source": "BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jUV9vOUxRV0Jnalo0Q2E3OHBHZmJaQ09pY0lEWHRFeTRxeTR4SHZTQkFONzQ1RE4xc1hJR1NlYTl0Vk9NRXVHVlVzNVVlOFFrY2FfUmlIVVNwR0szY0RCNnVGbDN0NUdOM2tQbHJFbVNEV3czZHc?oc=5",
+    "time": "2026-12-15T17:05+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper Finds Its Footing After Hitting A One-Year Low",
+    "source": "Finimize",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQU3Exa2kxdF9oOGF5Qlg3cm5YT1Y4TzFwZVFHTnFCZG4tUWVtQUR1a0dlMnlva0kwU09pdW1mUzctMHBMUUVHQ0tEcGJlamFmdHVhcU5IakJWa21jeXVwSmg5WC1aUzA1MFBmXzRDTmpWZVpRM1c3cWNlYTZhSzIxcDRZbDlBa2JnWHc?oc=5",
+    "time": "2026-12-15T16:14+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Giá đồng giảm xuống mức thấp nhất trong một năm",
+    "source": "Bnews.vn",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYWVMMTBfMjQyUEI4Ui1PS2VvejJHVW9XQXBneDRiZ3FrTjZOVXhJc1RscG1YNy1NWW9XeXRUTmRTVnVCUktKYWx0SDFQOXEyakVFZ0RtQXh6b0RvQ094RHlFRkZic0ZWOEhoZ3l2N0U5MXllTk9OaDB0VTNnSjcyNktR?oc=5",
+    "time": "2026-12-15T14:44+07:00",
+    "lang": "vi"
+   },
+   {
+    "title": "Metals fell across nearly the board, with LME copper and tin, SHFE copper, and NYMEX silver dropping notably, while LME aluminum and zinc, along with SHFE lead, zinc, and tin, led the declines [Overnight Market].",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNS1lQcXRmdjlfTU5wZEF1N0Uzd3hpY3FzM1RtUjhKMTVUa0NJNU9kYWJlNEFhakNHdEpUZGttZVhtTldJeklOV3dqcWg2WkhpZUFRZjVxOTJUWlhiWGs2bXg1LWZQNEZ4UnFUd0lFdmwtMVF5NlRBZGpVR0FTc3IyM1RJb3dmY3FLVERCbUlBTmxkdDVrUC01aGN0NVp2aVpzalBBcmxOU2pGYzJYOWNKeHV0ZzNRYzZqUkZNblpCaEpER2ZHakFOclhDbVNCQlV6NTdCaFZ1YUtYRDY0eFRYZjBCQm01VWc2WjVnRXVsY0lraVBlRlFtdmpPcDFNZnZkemU3a2JDMk16cHJiQmJxeGpWWDltdmZMSzRjQ29yMm9OUlozMFRlTmpvVHYyNVU4anBnSnVxRmIweWtKc0Z2dFF1UFY5QzM3cDhLUHhiWGZONS1mREljRkQ3QW1uMG9HN0dVdG1sMmFMSjc3ODlRblRqbWRfamtTTXQ2Z3ZGM3p0Zi1HLU5VZWF1Q0g?oc=5",
+    "time": "2026-12-15T07:32+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher",
+    "source": "ChemAnalyst",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5",
+    "time": "2026-12-15T03:05+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper Slips As Warehouse Stocks Rise And The Dollar Firms",
+    "source": "Finimize",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLW1QWEJ4TVhRLWZDX3FPeWd0cDU4NlBRTVAwWFBrLTVxVTU0d1MtSmRGZkVMSWQ4TGNBczZVcDJNSkQ4WU1mUkRQRDJRYTRISFlhT1Z2SmVkdmo1UENGWVR0dGZabDVPS3h2cVFGcmRCZmt0MldCQUQxM2tEMVF6M1ZSNmJ2Ykt2LXNLbGNEd2Y?oc=5",
+    "time": "2026-12-14T21:11+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Metals broadly fell, with SHFE aluminum, SHFE copper, lead, LME tin, and cast aluminum leading the declines, while crude oil and SHFE silver posted heavy weekly losses [Overnight Market]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQaUlldW1BemFMNFpQWmVyRGM3aW5HaUp6V0pZU2xxS0ZwV3c0NnMzSm5zTkVzNjB3RUtyQVVadGRUekNDLVRpOHU1UUEwYWhKOVhZZzdneFBuaVhETUpfcUJiQUR6bk9rdHJaMHIyYWVoQTBtR2NPc0FYX0MxYUt0dFdwX0ZHSndPd1prY1c3Zy1rMmNYbVphcU53UEw2V1l2em9VNWJvblRVTnNIZWtEckNlZWx2dmV4R0ZmUjVRV2R4eVpKWlFPaDlyNndHY215djRzZ2VZQmxyYmhpYzdfWnZiQ0paMmRCOGROSU9URzNmUzNBUXVkMVNGQ2VLT1N1cklGcjNvWTBtbjZySnd2WlQxd3FiYWZOVnc1Unc5amVXejlUTjZiYTZCb3YyX3NNMy1mZ1M3aDBsQ1JuM09NZThaZzg0TU9yb2pMaDVlWUx6QmR2VGFLWkdvYUlmbTlMNFRTOUFXUE9ZUWhqbnc?oc=5",
+    "time": "2026-12-14T07:25+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Giá đồng tăng mạnh khi tồn kho Mỹ lập kỷ lục",
+    "source": "Tạp chí Doanh nghiệp và Hội nhập",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQk9DMGZOLWgydUI0amxPOFFGMG5FTVdQdUtYVnU2STRVTGVlVFAyVjY2dm91Q0RaR2FGNUNWcXJfZnR6a2NxN0ZsZEh4Y19vdVZxbW84cGlmRHdkMUlvRjlWczdxM2JEUWRrN21pbjN2WElpNXE5SEdaN0dvMkExV3ZGdnJGcEZlaWdaak93VQ?oc=5",
+    "time": "2026-12-11T15:00+07:00",
+    "lang": "vi"
+   },
+   {
+    "title": "Dollar surges over 1%, gold and silver plunge, metals mostly fall, LME copper, LME zinc, SHFE aluminum, LME tin lead declines [Overnight market]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPOXJmb3NBS2ZmaVRUVFR6V3plUTdHWkdwR2JQNXc3R09lTmJlTTl5LXR3U1ktWGtmQkw1X0JGNEg3WloyMUVRRlM5U0pIZVhVMzdKNEh3b1UwamhnX1N1RWF3QlpFdjFNdTZRTGpXa2xkTU9WTmdXb0tRWUlkcWRVMFU5VDhYVXlfNkMxRHZpQ0YwTWtzUjFLLUVfT1h1R0tHdXBIbVRhLTZza2ZFX3pDRjc1bHc1UDRUWGhQU3NXNGUzQm1BU3hvcjBzT2xncTRRdTUzZG5CZUNDY05WTDlMNEtqVXBQN2ZBVV9LelJrVVpYdzU1MEQyU1JYNjVPVlBVeUhMWUFRYlVhY0J5aGtNOWJrcnc0S0FiM2NUX0NkTVl2b2dFclZTOU5xcmVkUENEVTJkSQ?oc=5",
+    "time": "2026-12-11T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Copper Faces Fresh Pressure as Strong Dollar Revives Demand Concerns",
+    "source": "kalkine.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVUVCUVFiZGd4Y3RFdHpvdVpNemtrcGx0VjBIWDR4bzZhcHR0MzFTSi1OZFotcXRwOGN3R1djQmNQNVo5Ulp3eGpvY2I4WXluZTJMZW5MU1hjbTV4ZE5pUlN0MUtnVzZFdGVwZ2FScXVRV2E1QVE1ODF1YzlKRlJNWUJiTm1uNnNwU25TUUZSR3U4UEpkYUdHSWNfenpISEgyTWZjS0JubHBia3l4Mk9aYk1B?oc=5",
+    "time": "2026-12-11T11:48+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "US Fed hikes rates by 25 basis points as expected, gold and silver rally together, LME zinc leads the gains, LME copper, SHFE tin and SHFE lead top the gainers [Overnight market]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxNaHhZVEVmMXFrd0xGTzNBdkpVbnQ3azJOZzl5OGdQbkxfWUlfLWsxQmdtUW9iU3YtUnExSkVIcWlFSEptS2hkellCMUlUWVIweng2RTVEUlNzUFJIdzd5NzZONlBLNzB4T3R3bV82MDlBV2xPMUZDZG8yZ0d3S3ZydVVlVy0zOXZueVJpSnM0SHU3YWYtRE9vazEtdmxFdVBWWHpxcEtjUHhzNG5CZE9EbnlzN1ZlcWMzUTNnLURuWnNLaVlocExBQUNxTWdmN19xQmtiMTdGYXBJUWJWc05kaWZvT0JMMGIwM0o5MWR6TFNJNE9iWkRzVFlpU3E4SHNuMGVZMWtnZmxWaGVmOHprUk5NY0tEVTR2b19rblg0S0lCd0IxbXBRRTJkY05yQW9lTTZqZHAyVmhweUF4UkVpMXZKV3RsS05yRVhzNllBVDk1RFgwR0I1Y0M4dXhXcmVhWGR3YjNB?oc=5",
+    "time": "2026-12-10T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "US stock overhang tests copper’s tight market",
+    "source": "ING Think",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaWdVY0NrUVdzR2pxa082WnN4d0M0MmRnckRaM3d0TEJHNFhMU1hydm43dTVYMEo3SVNlUkwzVno2cHVuMDdCenJ6aTM4UmlxMDBtX0dscE10bGFfWF8zbjZPX244M3JqQVVidFRETDNLOHhNZ01UaVRDSF84R3RvTWV2ek1scmVTZDYtcW5EdE5HUzVhdFBpNjV4TEs0LXpXanZBd2JqOFJnUQ?oc=5",
+    "time": "2026-12-09T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper price prediction: How US Fed rate hike will impact copper prices in India and US? Experts' views",
+    "source": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMl9pdUZIRERkSXhTS0Q5S3FuZzJaRllYcDZNaTJHTzBvTlBfYTQ0cVpfZ2MzcExJdGlkTmZra1dUY19kMWMtZnE2T1pFV0RUTjRKM0I4SlFQX095SUdQV3FPdlFma3lqaGpGTWRDalI0RDhtSWlxblZ0V2RLVXk3QjZXTHZNamNmWlJjQ3l6VUJSbDFVWVBIMEktRzJLNVUzZ2FWOTh6dWNqZi1scWhTUVhkYzFlV1dDMUZ6aEE0V2hDelZwNGlqVl9yeFlnSUZodEc3V1c4Y0ZyZExYNjlkektrdEFrdUlyN3JxNE5HZWEzelYtRHhF0gH8AUFVX3lxTE5sdkJleWNrTTRpTHhhYUk3UVFTZHB0MjZ1MThUSHBhTHJhY0piNE1GRElOQnZaVGE1bkVZdjUzYlhvZjFXMWVrS2N0emF6b2JMTDNpV3U5NWFxb0lCRHlXVEZXYTlzdUdaVUhGakhKUmRqcXhoNFc2WTlmOGZoZG5UUlVtREVCd0s2ZmNXdHk4dW9JblVPZXd1X3g1SDlqaVVILWZzWVphazV3MWU4WjdUTWZyUFJySDkyUFplMFdkbmJiU2dHcjFnYl93Q1NMejdsVFRJM2NWeG1OVlhjZVA0WFhIUEstclZWZG15S1dJRnpqWkdlelFxamFnNw?oc=5",
+    "time": "2026-12-09T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "SHFE/LME ratio falls, buying interest weakens, imported copper premiums pull back [SMM Yangshan spot copper]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQjlKVjBfOHgwLXp6Y053ZmdhaVZIQWNkcERwN2JyN1NMNXdjRFgxOTRPZlRpUHlIQWNCajhXZEpPNW0wMEZvNFc4YWgxTU1Ba05yT2VSWDhTTHZqeUJCWGFoYjlIOWJNbFB0TzV3VDNjLVV3S0Rxd3dXTzBFa2lsSnJIWFhIMXc0cVVPWU9YMThhdFpvYkM4cjdpZ2VfUWlzckRVbkxrV3hhblltblNfVExOX2VXVlFkQ3c0RzdIbDdXRzZIbjB2dmFaRl9waUxSZmhiYThWX1JQSmF6UEttODVQMUJzcEVzeXMxa2pMZzdaLUQ2c3BjRHU0MktMZzk4ODlveEM2eXZIZw?oc=5",
+    "time": "2026-12-09T12:26+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper Price Update: Q2 2025 Review - What's Next for the Red Metal?",
+    "source": "Investing News Network",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSnF2MEVNcHBVTnh5VU5UMmVqZlZhMlg4cDFOdDZmakxnc1RZbHJhU2l4ZFdxOWxvQS0ydDUzcm16YUxlOHNrZEc0bkhoU2N3Q1hIeHpXY0pVYVFnOHlSQzlPNUtmamU5eGdRaWpZYjI1aUFnU2xUX3d3NVB0UlJRVDFNLUdwcEZIMWNXNXZIa0hIX2Vhak4yVkZCNU1UU0pJS3pTeXlpTE40Zw?oc=5",
+    "time": "2026-12-08T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "US dollar and crude oil decline, LME copper, LME zinc, LME tin, and SHFE aluminum lead losses; LME and SHFE nickel, iron ore, and New York silver post the largest declines [Overnight Market]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPWC1hcEczR3Y5TFExcWFxcnNZSkRpb0Z4XzNLSVJ5WUJLTzlQU1NXVVo5TUJEQjVmNFNjOE5OVzZwWG5ielRuc0pQNkZQdE9LY3JKbFpQSkY2Vm9PRFlfSjFoZHRZbTlTTThMSnYwb2lCOVJnR3U1N3N3UkZTUnZSNzAwcXJwaVI3TUhJMHQxZVRjSVhyUDgtREdiMXZCci1WUXZ0ZzNKemNsMHpiZF9TUktJSTNSbFY0V3g3eVlsUTZxY2gtMHBnQWI2Z1JpRGlnZVZRUEdoZl9uRExEaVlJcUxYN2pGd1lPdU5aNFZTR3AtZ1ZoNGJZTUNtZi1PSkt6Rkt0YkRZWGEzY2RUQWxLYS1mYl9xT25RTzBwUEFGRGt3MkdTZ2lIN0lzeEtsUkZXOVdZUFZRY3VqR2laODFCSk1sc1dSUm51RldQbjE2dFJxUlc0dVY2M3AzMGNkLTB1aGV6ZDhrTEhZbVRoaE1iVi1B?oc=5",
+    "time": "2026-12-08T07:36+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper (XCUUSD): Has the bottom been reached? for CAPITALCOM:XCUUSD by Swissquote",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ3FFdFl6YU53ZWhoVmR6a3ZmdkhzODlYbTA0SGwwQ2ZCd0xYUVhsNWRwdzN1WHV6aER5aHplb2VkZ1puXzRpTS1xRDZWYjQwWXBSTU4xZ1lYUGxSUGRrdkFBa09WN0tvWFcyVDdOOTdwTmg4bTNmaVlhRlJHei1VaXlDbW5manZDc0M1NnRFNHRmNGhyOUVz?oc=5",
+    "time": "2026-12-07T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Tech jitters, oil and Fed meeting weigh on copper",
+    "source": "The Standard (HK)",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWGVqUU9wNDdYVEpuMzA0OWZ3T044Y094em5EUkhXZ04wR05IQ1Ewc1BtdWNpamxTRFVHdkIzLUFfT3lPLS0tdXpKWE9mQTlJS21iZERYQmxSOUxhT1ZhNHgtSjRELVVoMzh4cEUwWVJONHVfc015ZjJPTUFUbFV2em5rSE02YlBSTklSNmc1VGM4NDBXQ3drbTl3c1EyalJteldkVQ?oc=5",
+    "time": "2026-12-07T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Metals show mixed performance, LME copper leads base metal gains, gold and silver continue to rebound, SHFE gold surges above 800 yuan [Overnight Market]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxObjZvWGxyWlY4Q0tlNnFNekxsam5iRHY5eTliLTIyYnJPSkdmUy1tUjE0S1ZwbkxKcUtQaDRTd2MtV2JnSmRWdzJvWGpGMTJXVW85bjluRTJaZWtGd1VRa2JuUHdMMEpFTTRvWDVsMlc3TEROWmp4R3J5OVNFR1QzdXpUdnRremtyNVd6RW1pTmhVZEx2NGR2M0F4VGZkWHpBVXNPM2J4N2xDNW9lNF9TZHN4dUxLYUh1WkNzRXQzZ0gxb3hYOVJ1WjRvVjBEc2gyVExDSFZOcUo4cHo1LXJ5cmxNeHVpYXZWSWNpWm9adXpGNWRfU2N5dUdTeEtueERTRDU0TW5Za2Y2YWdLT3NPbFJ5dnczV2VhVEZ6SEp2UGo1bHE1RVljczZxMWN5STBrNzh2ZFYtanp0WUY5SXk4TU1rVHdHdw?oc=5",
+    "time": "2026-12-04T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Low Inventory Supports Copper Price Recovery; Watch US Fed Rate Decision and Import Arrivals [SMM Macro Weekly Review]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOVWhSd2l4aU5qeHdkbXpPT3dBUVo0TTdyWVRkeUVfVWlqWG9YSDFnOFJQQm1ZVWZnS0RpWVJHWkZSeTExZVY4WlZodFFDZFFRV1ZRZzlhWm5PYnEyT0haUzJxeUxMdFFqRGJOZnZtSHNoQXFnUVhDMnNUV1FWWS1YZV9aYUloa2tCMl9JeXdmSzRCamJ5SmgtOV90NkxQbW5TajVTN205VDRKZVBvM0phUVRuekpvR2MzWTFxNFBsWlcxTnFtbHViVzBzR3BtbHV6dXdNdGFnam5hNU5KZ0VvNmxRVjBtZkNiQndNUmZncTNZSDNkSmR6a0xwQ0p3NEhta1htM0tySTM5ZzVEZVNsRmF0ZHlScUdmekE?oc=5",
+    "time": "2026-12-04T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper falls as wider market selloff ends bright start to month",
+    "source": "Moneyweb",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMEJvZFVqazhTZnlvOG43aXI1NXROUThoR1dBYTVsVTJpR1JaSHJPY0NQVGtYZkFYbFRGM25YbVk1bERNa2UxZ2d3U1lMLXJycDNmSXl4V2VjQWNDdFlPU2hBd0IzX0dzcWJQWDNZN3V5dW43NWlGUHdWbGpDVEs3RHFodTBJWmR0TUwyTy1LTnRid1dDNVhyLVpNd3U2dFNK?oc=5",
+    "time": "2026-12-04T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper prices firm as stronger dollar offsets support from Asia stock outflows",
+    "source": "Business Recorder",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnU2REViUVVaUlV0YWxZRlpCYWRfWXNRTWxYQ3Vydk5FOXpmczhIT3p0MGQ5bkpVaGdyc3NKZUFrc2VLT051UzdZbU1TVG9HNngxQndNaWo5VEJ3MFNiYTJQdW1mQjdIN0xDUWhNeWNuVVNWcU1fNjhxbG0wemRKRnBfem1RWWhCbE9LdVhNanhsVnB6VDNFcFhVMWp1RHlVaHBmQnFqbk1GQ3VZYW1qMU81cE1nSF8yT0HSAVZBVV95cUxNOVdLS250Ym5wazR5TFZjSkVhRTR2QjVhVFgxQTVGUWtrVE9Odkp4OWVtRVRUZF9obzM4WmlOcTkzcEUxYTEwYXl6dE5CQS1EemNuQkRzUQ?oc=5",
+    "time": "2026-12-04T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Metals show mixed performance; LME and SHFE tin lead the gains, SHFE tin rises for six consecutive sessions, LME copper, gold, and silver post the largest increases, SHFE nickel leads the decline [Overnight Market]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxONDBaMnBpZ0l6SkUyRjZndEVWUDFMdVpTcjlGaWxqXzROdWo2ZnE4RXkyUU9rTkRUNjNudWNtYTc5Y2pFOGYwbDQtZXl6U0k5NGxRTzlDNVNtZHo2VGw5Vl9MTFVxYWw4ank3WElheF9uR1JFY3RCU1hhY0g0b3FXQUp6X3ZxVlVkMFdMN3dLaVh4SS1CNlc3RU1zUUhuaTFTeWdiZnQ3VWg4cDl2a0FYRzExTnI5ZTZZWktmazk2b2NiTDdPT1dyUVpGSzdSTlJPYk5nQmJkd3VkS28zTktKeFhCUGxXWHBJM2YwVUx5c2VaUWJ6ZkE3S05TMU1CeFk2N0VsMnlPcm9MY041bllxcDdkdEE3QTByb054ejUwTElaenZxTHEtd1RJYS1HZnIwdHZFUm5FRzBfWmpOek1JQTVWQWNXS1R6ZGZoN002RDE1ZzVFX3ZHd1dCTHB5UlpnUjV6ZlZjZzhjdjE2eWVTUF9iTHJBWUJOQ2Z6UWNvdlZjYlcycGdfMUJUa25obWtQN2JZ?oc=5",
+    "time": "2026-12-03T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper price extends rebound, but investors remain wary",
+    "source": "Mining.com",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYWNsdVpQcTRLcXVHeXA2a2xkM3RfbXo4WWZ6VHZEaDlOczl0OTBiMWxNSDV0S3BRSm9wMGNucVdKTDFHSGFFbkZkMkxTdDhjb0FDc2JpVTdEMkt0UElKR2RoaW81VUIyUWpvV0daX2doeW5Ea0kxbUFsWWZqaHkwVDA3aXhyMDdxanc?oc=5",
+    "time": "2026-12-02T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME metals rebound as copper, aluminium, zinc and tin regain investor attention",
+    "source": "kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2pjTVJ1azM3eUctdzdNYnU4MWsxZW1JYWtRN2s0RjI4X0RlXzNNZVBYNlAxNkZxeUd2T3BJNGU5VnVWenZqeFN1TnU4NVpra1NUb3lzVUViajhXQlRIcGwyQTlYc1ppNDNDR2JEaWJWYk9oWXdLVU9lV1p1ZkpwX3l2dDFMSkNOZFJHeFRFdWdlaDhjQmRfVlBEREJwYjlCZjM2OHFHMzR4cFZyTnExTWJzTGs?oc=5",
+    "time": "2026-12-02T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Indian Brass Billet Offers to China Rise Alongside LME Copper Recovery",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQTEk5bVlGSnMtc3RwdWVLenA0dlV6U29scHMxQjZFNjJBY3E2Z28wU1hHYzFndzQ5MHJmVWo5QW1OVEpCSWJuSWVOOW8wY2Y1N09VZUJrMTJnNGZYcnJ6T0ZiNjNPUUx4aDB4aVVsNi1qazltOUF6dktkYWdtM0NTSHRObE1FN295aTBWWUxyTENYSTNQN05penl0eDJXQ2dBNWxOOFZPM1locXZnVElZN1B6NVg0Tk9mSDVod1BjeUZzN2VtSzZQUFRieW9pWDJUOVhnemxqRGFER1EwcHc?oc=5",
+    "time": "2026-12-02T14:46+07:00",
+    "lang": "en"
+   }
+  ]
+ },
+ "Al": {
+  "source": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Al_cash",
+  "daily": [
+   {
+    "date": "2026-08-14",
+    "cash": 3248.0,
+    "three": 3246.0,
+    "stock": 248300.0
+   },
+   {
+    "date": "2026-08-17",
+    "cash": 3272.0,
+    "three": 3272.0,
+    "stock": 246925.0
+   },
+   {
+    "date": "2026-08-18",
+    "cash": 3219.0,
+    "three": 3234.0,
+    "stock": 246925.0
+   },
+   {
+    "date": "2026-08-19",
+    "cash": 3191.5,
+    "three": 3212.0,
+    "stock": 246925.0
+   },
+   {
+    "date": "2026-08-20",
+    "cash": 3182.0,
+    "three": 3183.0,
+    "stock": 246925.0
+   },
+   {
+    "date": "2026-08-21",
+    "cash": 3227.0,
+    "three": 3244.0,
+    "stock": 246925.0
+   },
+   {
+    "date": "2026-08-24",
+    "cash": 3215.5,
+    "three": 3235.0,
+    "stock": 246925.0
+   },
+   {
+    "date": "2026-08-25",
+    "cash": 3188.0,
+    "three": 3206.5,
+    "stock": 246825.0
+   },
+   {
+    "date": "2026-08-26",
+    "cash": 3227.5,
+    "three": 3239.0,
+    "stock": 246825.0
+   },
+   {
+    "date": "2026-08-27",
+    "cash": 3212.5,
+    "three": 3216.0,
+    "stock": 246825.0
+   },
+   {
+    "date": "2026-08-28",
+    "cash": 3222.0,
+    "three": 3241.0,
+    "stock": 246725.0
+   },
+   {
+    "date": "2026-09-01",
+    "cash": 3261.0,
+    "three": 3261.0,
+    "stock": 246725.0
+   },
+   {
+    "date": "2026-09-02",
+    "cash": 3255.5,
+    "three": 3253.5,
+    "stock": 246225.0
+   },
+   {
+    "date": "2026-09-03",
+    "cash": 3303.0,
+    "three": 3303.5,
+    "stock": 245975.0
+   },
+   {
+    "date": "2026-09-04",
+    "cash": 3292.5,
+    "three": 3293.0,
+    "stock": 244525.0
+   },
+   {
+    "date": "2026-09-07",
+    "cash": 3310.0,
+    "three": 3308.0,
+    "stock": 244525.0
+   },
+   {
+    "date": "2026-09-08",
+    "cash": 3325.0,
+    "three": 3319.0,
+    "stock": 244525.0
+   },
+   {
+    "date": "2026-09-09",
+    "cash": 3352.0,
+    "three": 3338.0,
+    "stock": 244525.0
+   },
+   {
+    "date": "2026-09-10",
+    "cash": 3343.0,
+    "three": 3318.0,
+    "stock": 244350.0
+   },
+   {
+    "date": "2026-09-11",
+    "cash": 3274.0,
+    "three": 3250.0,
+    "stock": 244100.0
+   },
+   {
+    "date": "2026-09-14",
+    "cash": 3311.0,
+    "three": 3257.0,
+    "stock": 243850.0
+   },
+   {
+    "date": "2026-09-15",
+    "cash": 3260.0,
+    "three": 3236.0,
+    "stock": 243600.0
+   },
+   {
+    "date": "2026-09-16",
+    "cash": 3310.0,
+    "three": 3289.0,
+    "stock": 243600.0
+   },
+   {
+    "date": "2026-09-17",
+    "cash": 3303.5,
+    "three": 3285.0,
+    "stock": 242600.0
+   },
+   {
+    "date": "2026-09-18",
+    "cash": 3285.0,
+    "three": 3282.0,
+    "stock": 242600.0
+   },
+   {
+    "date": "2026-09-21",
+    "cash": 3262.5,
+    "three": 3273.0,
+    "stock": 242200.0
+   },
+   {
+    "date": "2026-09-22",
+    "cash": 3242.0,
+    "three": 3264.0,
+    "stock": 242125.0
+   },
+   {
+    "date": "2026-09-23",
+    "cash": 3240.0,
+    "three": 3260.0,
+    "stock": 241375.0
+   },
+   {
+    "date": "2026-09-24",
+    "cash": 3228.0,
+    "three": 3252.5,
+    "stock": 241375.0
+   },
+   {
+    "date": "2026-09-25",
+    "cash": 3254.0,
+    "three": 3267.0,
+    "stock": 241375.0
+   },
+   {
+    "date": "2026-09-28",
+    "cash": 3248.5,
+    "three": 3252.0,
+    "stock": 241375.0
+   },
+   {
+    "date": "2026-09-29",
+    "cash": 3225.5,
+    "three": 3232.0,
+    "stock": 241375.0
+   },
+   {
+    "date": "2026-09-30",
+    "cash": 3204.0,
+    "three": 3210.0,
+    "stock": 241375.0
+   },
+   {
+    "date": "2026-10-01",
+    "cash": 3120.0,
+    "three": 3131.0,
+    "stock": 240625.0
+   },
+   {
+    "date": "2026-10-02",
+    "cash": 3109.5,
+    "three": 3122.0,
+    "stock": 240375.0
+   },
+   {
+    "date": "2026-10-05",
+    "cash": 3107.0,
+    "three": 3118.0,
+    "stock": 240375.0
+   },
+   {
+    "date": "2026-10-06",
+    "cash": 3134.5,
+    "three": 3148.5,
+    "stock": 238875.0
+   },
+   {
+    "date": "2026-10-07",
+    "cash": 3102.5,
+    "three": 3114.0,
+    "stock": 238875.0
+   },
+   {
+    "date": "2026-10-08",
+    "cash": 3060.5,
+    "three": 3069.0,
+    "stock": 238875.0
+   },
+   {
+    "date": "2026-10-09",
+    "cash": 3055.5,
+    "three": 3070.0,
+    "stock": 238875.0
+   },
+   {
+    "date": "2026-10-12",
+    "cash": 3055.0,
+    "three": 3060.0,
+    "stock": 238625.0
+   },
+   {
+    "date": "2026-10-13",
+    "cash": 3036.0,
+    "three": 3037.0,
+    "stock": 238625.0
+   },
+   {
+    "date": "2026-10-14",
+    "cash": 3010.0,
+    "three": 3013.5,
+    "stock": 238375.0
+   },
+   {
+    "date": "2026-10-15",
+    "cash": 2999.0,
+    "three": 2994.5,
+    "stock": 238125.0
+   },
+   {
+    "date": "2026-10-16",
+    "cash": 3014.0,
+    "three": 3012.0,
+    "stock": 237875.0
+   },
+   {
+    "date": "2026-10-19",
+    "cash": 3019.0,
+    "three": 3012.0,
+    "stock": 236375.0
+   },
+   {
+    "date": "2026-10-20",
+    "cash": 3003.5,
+    "three": 2997.0,
+    "stock": 236225.0
+   },
+   {
+    "date": "2026-10-21",
+    "cash": 3031.0,
+    "three": 3024.5,
+    "stock": 236125.0
+   },
+   {
+    "date": "2026-10-22",
+    "cash": 3033.0,
+    "three": 3008.0,
+    "stock": 236025.0
+   },
+   {
+    "date": "2026-10-23",
+    "cash": 3043.0,
+    "three": 3018.0,
+    "stock": 235800.0
+   },
+   {
+    "date": "2026-10-26",
+    "cash": 3047.5,
+    "three": 3027.0,
+    "stock": 234050.0
+   },
+   {
+    "date": "2026-10-27",
+    "cash": 3078.0,
+    "three": 3064.0,
+    "stock": 232100.0
+   },
+   {
+    "date": "2026-10-28",
+    "cash": 3101.0,
+    "three": 3084.0,
+    "stock": 231900.0
+   },
+   {
+    "date": "2026-10-29",
+    "cash": 3071.0,
+    "three": 3064.0,
+    "stock": 231675.0
+   },
+   {
+    "date": "2026-10-30",
+    "cash": 3114.0,
+    "three": 3080.0,
+    "stock": 231200.0
+   },
+   {
+    "date": "2026-11-02",
+    "cash": 3095.0,
+    "three": 3060.0,
+    "stock": 230775.0
+   },
+   {
+    "date": "2026-11-03",
+    "cash": 3082.0,
+    "three": 3042.0,
+    "stock": 229475.0
+   },
+   {
+    "date": "2026-11-04",
+    "cash": 3135.0,
+    "three": 3074.0,
+    "stock": 228750.0
+   },
+   {
+    "date": "2026-11-05",
+    "cash": 3160.0,
+    "three": 3097.5,
+    "stock": 228475.0
+   },
+   {
+    "date": "2026-11-06",
+    "cash": 3117.0,
+    "three": 3050.0,
+    "stock": 227600.0
+   },
+   {
+    "date": "2026-11-09",
+    "cash": 3147.0,
+    "three": 3059.5,
+    "stock": 226975.0
+   },
+   {
+    "date": "2026-11-10",
+    "cash": 3137.0,
+    "three": 3027.0,
+    "stock": 226850.0
+   },
+   {
+    "date": "2026-11-11",
+    "cash": 3223.5,
+    "three": 3064.0,
+    "stock": 226725.0
+   },
+   {
+    "date": "2026-11-12",
+    "cash": 3155.5,
+    "three": 3032.0,
+    "stock": 226350.0
+   },
+   {
+    "date": "2026-11-13",
+    "cash": 3150.5,
+    "three": 3018.0,
+    "stock": 224150.0
+   },
+   {
+    "date": "2026-11-16",
+    "cash": 3332.0,
+    "three": 3020.0,
+    "stock": 221900.0
+   },
+   {
+    "date": "2026-11-17",
+    "cash": 3060.5,
+    "three": 2940.0,
+    "stock": 220350.0
+   },
+   {
+    "date": "2026-11-18",
+    "cash": 3095.0,
+    "three": 2865.0,
+    "stock": 226150.0
+   },
+   {
+    "date": "2026-11-19",
+    "cash": 3105.0,
+    "three": 2845.0,
+    "stock": 224425.0
+   },
+   {
+    "date": "2026-11-20",
+    "cash": 3184.5,
+    "three": 2831.5,
+    "stock": 223525.0
+   },
+   {
+    "date": "2026-11-23",
+    "cash": 3201.5,
+    "three": 2834.0,
+    "stock": 221400.0
+   },
+   {
+    "date": "2026-11-24",
+    "cash": 3120.5,
+    "three": 2789.0,
+    "stock": 220350.0
+   },
+   {
+    "date": "2026-11-25",
+    "cash": 2849.0,
+    "three": 2760.0,
+    "stock": 219200.0
+   },
+   {
+    "date": "2026-11-26",
+    "cash": 2980.0,
+    "three": 2820.5,
+    "stock": 216650.0
+   },
+   {
+    "date": "2026-11-27",
+    "cash": 2983.0,
+    "three": 2835.5,
+    "stock": 215625.0
+   },
+   {
+    "date": "2026-11-30",
+    "cash": 2929.0,
+    "three": 2806.0,
+    "stock": 215025.0
+   },
+   {
+    "date": "2026-12-01",
+    "cash": 2905.0,
+    "three": 2818.0,
+    "stock": 213025.0
+   },
+   {
+    "date": "2026-12-02",
+    "cash": 2961.0,
+    "three": 2845.0,
+    "stock": 212050.0
+   },
+   {
+    "date": "2026-12-03",
+    "cash": 2910.5,
+    "three": 2807.5,
+    "stock": 211825.0
+   },
+   {
+    "date": "2026-12-04",
+    "cash": 2997.5,
+    "three": 2842.0,
+    "stock": 211600.0
+   },
+   {
+    "date": "2026-12-07",
+    "cash": 2960.5,
+    "three": 2816.5,
+    "stock": 211350.0
+   },
+   {
+    "date": "2026-12-08",
+    "cash": 2949.0,
+    "three": 2814.0,
+    "stock": 210700.0
+   },
+   {
+    "date": "2026-12-09",
+    "cash": 2980.0,
+    "three": 2811.0,
+    "stock": 209700.0
+   },
+   {
+    "date": "2026-12-10",
+    "cash": 3080.0,
+    "three": 2812.0,
+    "stock": 210000.0
+   },
+   {
+    "date": "2026-12-11",
+    "cash": 2975.0,
+    "three": 2757.0,
+    "stock": 209425.0
+   },
+   {
+    "date": "2026-12-14",
+    "cash": 3071.0,
+    "three": 2714.5,
+    "stock": 208675.0
+   },
+   {
+    "date": "2026-12-15",
+    "cash": 2770.0,
+    "three": 2669.0,
+    "stock": 215275.0
+   },
+   {
+    "date": "2026-12-16",
+    "cash": 2925.0,
+    "three": 2690.5,
+    "stock": 218400.0
+   },
+   {
+    "date": "2026-12-17",
+    "cash": 2872.5,
+    "three": 2706.0,
+    "stock": 218025.0
+   },
+   {
+    "date": "2026-12-18",
+    "cash": 2925.0,
+    "three": 2713.0,
+    "stock": 218350.0
+   }
+  ],
+  "news": [
+   {
+    "title": "Aluminium prices extend low-volume rebound as bearish momentum continues to fade; Upside Limited Amid Macro Bearishness and long-term easing",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNQ3VKX1FGRVF0NFdFNzJQSl9Yc0U0bUx3ZEhPV2hBOGZseGRMNW5MMnJhTHA1bmhpekpPWVR3VnBPejFUXzBvZHZHcjZKUG5ralFYMy1lTTg1SFNBOXpYdDVfOXduMFNtWXRzeFJ3a2d4S2NBajU2V0ZZUVoxZU82eGgzdW1JNVhfSjNRdzRZOGdEYnFZbEdHMlpnMVE4eFZONjhsRkQ2SHhFa25uNGZXZ1VodmFUZy1MQ1IzeUdiVlRjY1FGbkJwQUNUUmwwUElKajNUUU9QdDNpeGd5d2UydFFaU2ExTXlDVmxEVGg1Ym1vUzF3czZ3SllmNEhqckREb1RBZjZWWF9OUnI5a1lqTnpheXJQLUo0eVE?oc=5",
+    "time": "2026-12-21T13:01+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminium cash bid rises $2,924.50/t as all major contracts post gains",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPV21jcTZCek1RXzFWM0hfZHdjWlNzQUdsa01LZWRzNFBTdF9BSU9LaENmQ2hCVDdHekhDbllHdzRLb21UZzhyMm5VMGVwd3pBYXVNZ1l0WTRZUTNNYU83QlVqZFlGd0IwT2xVNm43LTk3V2g5RTRkbldGenc0elZJUXJjNmotSFVabmxFNlRNVnVrYllmRWtYUnA2S3diSTY1UnU4dm5NSjVKTmRjUFpz?oc=5",
+    "time": "2026-12-21T12:49+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Aluminium Alloy Day-12 Dec '26 Futures Chart",
+    "source": "Barchart.com",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VRXdYYlZnOUNWRC1oMEdfelNSU2tZVDN3N1FmR3pYNks2dmpwVnJBQTRUd3JrNHI4a05TVFY0WHBhN0tJTS1tbzdYWS1iT0hVSXVLalBkNko2b0phZ3cyOTFXRXBUTW15RHEzSmhWOFVEZw?oc=5",
+    "time": "2026-12-20T23:13+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Aluminium Alloy Day-2 Dec '26 Futures Chart",
+    "source": "Barchart.com",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpZmtNd25RMHRqTGxnZEJuT2U2U3B0c25NN2dTQ0dWREk5ZkxhMXYzYXlCeks0cmwyd0wwVHhpanFhM2JqU0VDTm5UOXI0OE1WS0FOTUlPdHJDMDFnemZqWFhTVE5ZNjF4c3liUGs0ZnJzdw?oc=5",
+    "time": "2026-12-20T12:36+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Aluminium Alloy Day-22 Nov '26 Futures Chart",
+    "source": "Barchart.com",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mbkd0YUlvUWRBMzVDVmtUODk1cjg3dXJnUFZfeEt0aWNQS3JaYmtzWU9sTG9kZ0tVOW12TVRmTU1sZWN6ZHg0ZFlrNFF5TjVWdzBQMlFzRGxZd1JISmE0R0tyNTVjMnJpN2lFVXc1MTlIQQ?oc=5",
+    "time": "2026-12-20T11:12+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "US Midwest aluminium premium falls 11.2% in early December as LME backwardation drives inventory sales",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeWpJMjRLb0lWdlBPR2lVcU03MFpDTzBfUkZvNU5DMGNyakRYT1VQYVVLVHh3bW1nODNpeVhXaHEtX1lLZXNEUm5NSlBadzZ0RFlJRGpnZkg2SHViMU9iSW9CbVg4YkNVcy1zNVJ2dnc0ME5rd2pmNVBXbklSWEwzQUN5ZGRCMVJ2ckVzWk9JSnpWeDBCcVcxYkQ1REM3OG1JVWR1QXJsTEw4aXB3RGtpQnR3Tm5YalZxYWUyeWh5am1WSzVJRGxyNVo1NkY0UjF2TlpPMQ?oc=5",
+    "time": "2026-12-19T12:46+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Thị trường nhôm khan hiếm nghiêm trọng, đẩy chi phí sản xuất tăng cao",
+    "source": "Báo Công Luận",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWjBVX2FiVXhQVlNNN09NaU9BZ1BaNnJHOE9ORi1oVmh5QjNvX1hQZXlOZDhxZ1dtaXRVb1ZDVURNTzBYT1VlMGpRaF83c1ZpMzVIQ3BVSTRGVC1uMEM0ZHBvQmFsY2RjSjZIalVsVTRwaGdISDRWVEdqUklnXzlTOTdzbjF4Zlo1cHE3U1A4Vld5dHVOR3U4VlBobHlHTEY4U1pkQ25lWQ?oc=5",
+    "time": "2026-12-19T06:36+07:00",
+    "lang": "vi"
+   },
+   {
+    "title": "LME Aluminium Alloy Day-19 Dec '26 Futures Chart",
+    "source": "Barchart.com",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwSG9JUHFuYVJVSkV1LWc2akJIX2NYRXFjTV9jV09EN0UxdTJZUEFCaU5sWlhEWUhTSkw1U2hKbnhqTUN0c3pwWl96azFySVBoZWc5ZmhoX1hGQlJ1aDh6RDhYQmphN2piNmVrZHZEWGw2UQ?oc=5",
+    "time": "2026-12-19T00:42+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Historic aluminium squeeze on the LME drives up costs for manufacturers",
+    "source": "Financial Times",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWdXS1hQSWF4RlVHYTQ1MktnWnpyMS1mRFFheE1GSS1wMlc5WVhFSHU2UHF3Sm1ES2xHTjZHeHFtWU9oUmhOMnY4eWNXNGdfbmhGLVlBdmVsRTNBaVpkN1VLNDd5M0oya0lvMTI4NUdOZUFiWlJXdWY3cEQtd0h1ZmZYbjQ?oc=5",
+    "time": "2026-12-18T19:13+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Aluminium Alloy Day-2 Feb '27 Futures Price History",
+    "source": "Barchart.com",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1VMEp2LXFYVlBReWhxamU4cjVzZFc1T0JON0QxYzNZUm15dzFvejdNajdGOVhySnFJOFJCdzhBQVFGQ2RZQzViVzBUUjlQbTNybUU2bm56UWd5MEdDUmtzNXB0RGllbHdSTWk5R3pQNjZ5bzB2VVY5S3JvSQ?oc=5",
+    "time": "2026-12-18T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminium cash bid falls to $2,872 as Asian reference price gains 2.36%",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeTB2SkJtaWxTc0VITnFYY2toQ2NnaTlUR3NuUm9VUGNyR3NxQ0E4U2ZEZkU3NTlJaU9yRmotTlhmbzVrRXNSd0hfeTV3dHZLV0RqTFlqVjg4a0p1TEhUOGY5akNkV1NnbmFlOWgxZXhWaXRIdlY5T0F4RTA3Z1dZMGtQdGlLVEwtQUpSbUJBTFhYMVBsNDdtY3BmX0F2NEw3aEwtUzBNT1ZTOUxwTTdB?oc=5",
+    "time": "2026-12-18T12:45+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Aluminium prices rebound on low volume with bearish momentum significantly weakening; Rebound height limited by macro bearishness and long-term easing",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQZXF5aDhmamxvM3BmcVRuU1AzYTllVThXenBOY2hRQzFyekNaOFVibHZwenNWM0VOeDdVN0E2OVJ5UUNGXzFlNDJRUnhhU3p1aDVFcGZjTjVScUVXcFNXY3FWUGhCTmhSdE43UUZDOVhUR3hwc2Y5UWpWbUZqSjdsZUh1MUFrZkVNV3NmRDlieEdrOHNhRGNsVXlyVGNham96RW4zMms5X09PTHNBZXJSczJkQmtPc2Z2UzA1cnJ1c0ZqZFdacUtJYTVOSFZjbUhCSDgtX29FWjZnNzFOTlhZZDlPLWxwcjVRRVRhdjRqbWUtMC1maTBBMEpMVkwyR21oOUVaVENlOHVXMnNvUGxNNVhRNW8wVDgyZFotTjlaRUxWb1VOak5v?oc=5",
+    "time": "2026-12-18T12:21+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Aluminium Rises On Low-Level Buying As LME Stocks Stay Near Lows Seen Since 1990 By Kedia Advisory",
+    "source": "Investing.com India",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOamhWcnV5RmxNQlUyYzMxYUlxd2dMVEdqbTdHcFhpdXJUU3dRZkp0RGdsZWZmcG1aSGswQ1V4X1NCZWx2ajJzNEZvM2RMQ2VqUzhZMWdveW42c0wwdFozN25HVnRYVTd1WFRzSXF0RXZzR21EeGdWbmRqMUphaVhIVTFER1Y4VHFsUEEtSTJjUmsxcWgyT3ZldGtQY3ZfaV9OZ2FYNVp6a3g2bEgxMFR5Z0VwZmpiTk9YTHdiWEV5bS1pVHBpV2s2VzRVRHJ0eFk?oc=5",
+    "time": "2026-12-18T11:54+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Europe’s aluminum industry urges LME to investigate whether traders are behind squeeze",
+    "source": "Mining.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZEtSV3dFclBROUx3Z0FDckVBQjNrZGZ1dWt2SzYyUFRsWmlfelVBZVhUT25XNjBvblF4VE4xSTlnR2NhZUYxcHRiLTNCanBCOVNqSlBXaFFMVkhLZ3hTcHBybXo3QXJEOUZjaG1qVkp5Q3BXUkJGQTRuSnp5S2ZWSU40cGJSNTFrUzB0LU5vd0NaUVoyXzZTMlNJclROeGxHS3FkeHByTGtPekFGaloxNFVoYw?oc=5",
+    "time": "2026-12-18T09:30+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Aluminum Buyers Want The LME To Check For A Squeeze",
+    "source": "Finimize",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTVRfVk83Q1pLNmstbDZOWTlzcHRibkJQUXE5aTJfSHVEcWluMkEwTkFMVi1OMm5VU3Izd211SzlXNWdBLW9CMTRDekljVk12MXNVckZSYUJ6UXpjSDJHUjhuaUd3cEMxeTdPYU83VmpRR0hYVmFZekdabnA0c2UyeHFCWnVRZ3M?oc=5",
+    "time": "2026-12-18T00:10+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Europe's aluminium industry urges LME to investigate whether traders are behind squeeze",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPTjFlMmROV0VBcDlZSWhES21ORkZuNjAxMnNQZUI0Y3Y1c3M4RkU4U2lnWXZsTGZFZG5zZHdlMWtBcFJUVEtoNGhnb0RBWG1OOG1pNFYtcG0yZ1JBUWFqemtmTkNwSzFTNWVWYjZ0Zm1fWEhNZHN6LWZ3WEhFb2p6Q3BKcm5FYnRYUGJfZ0ZsTVg5TWpXdGxwQm80dGdHSHZ2UEM2MTQwYmJHT3pSWm4ybG40MDlWWnp1TUhEYVBwVzRtYXR0VnlLR2syREQ1d21qZjZYaTNKOG9RaWxnUmFfRVNfQWxvaHZIREhMNVln?oc=5",
+    "time": "2026-12-17T23:59+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Aluminium Faces Fresh Pressure as Dollar Strength and Industrial Sentiment Weigh",
+    "source": "kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1lnTTE2YTd3VDhKQ2hMR1JTXzZwYnFZZUZMeDB2UG1uY3hIZ2hCTDg2MTFkbElna3AzdHJPWFkxbmJfcy0zVlhkenBxRVROQ2FmZGp6TWRnVW1mMDVsNV8wYmJPcFRhNFFLckVwWTBwV0VPekl3cGtjR0tLem9rak4xMXdraVppN3hJUUMxNmVhUzViRXF5SE1ONzFfWU5YLXdqcTBIendMUmxYSXNId21GMVJ3RHhTejdiTFpR?oc=5",
+    "time": "2026-12-17T23:15+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Technical Analysis of LME Aluminium Premium Duty Unpaid European Futures (Feb 2028) (LME:EAG2028)",
+    "source": "TradingView",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMWFdHbVRNRG9sV3BmQTZyZHo3REdSWEZKQUNGZlpEMGdsZlBQWmE3bHFLVHE3bWdtM2hlSGxILWRBaHptR3d6aDIwSWZfV0FVSlFTVF9JakNLb3lTQXBhYUdseU11Q3FWSldPYTRoVUx1eVo1aTdScXNGTXQydw?oc=5",
+    "time": "2026-12-17T17:50+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminium price surges over 5% as stocks plunge to 215,275t on Dec 16",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNREsyRWdzSWNaOWhjQnZOLXdfWFBTcks2UjFxeVZQRlowN0xhaDNnVkdWVTBLUVBTd2ZTSTVfYnplLXp1QjI2aUFTR0haNHlQU0lPWmpveVcyY0lVYkNyaHVCU1pvLTdTUnQ0N1B2bHdxUjZ4Zng4X0J5bHFKaDNtZ2tXb0VjNThFNzZKczdxTEpRODRLXzM1Y0RZYlBZMXhtVjRXaTBFMWlWLWZhdlE?oc=5",
+    "time": "2026-12-17T12:32+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Tightens Aluminium Trading Rules as Prompt Metal Squeeze Draws Attention",
+    "source": "kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdVM0LUFzRmVFX1E5TDBzUnBJX2JGSEV0Qm9hNzhSZ1Z0TXN4YmVfUUg0MWdWa2RrMENyckg5VUhTZkUxRm9PNFFlNWVYa2I2UzFjekJqMm9PV0dOTWpMNHBnUzlpQllsTGZlcTNnTXE1SkhsdmEwaUI5eHVNelBoTGRJVG9HMkZKUlhidEZBcXJCTG5BbUVhN1dad0xVNHpOM2tMa2dSa29QTzdXZjRCeERVUQ?oc=5",
+    "time": "2026-12-16T22:14+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME base metals mostly decline week on week; aluminium leads losses amid Fed pressure",
+    "source": "Fastmarkets",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTFhTQzVOcEkyd0hxeGdzdk1vNE8xX2RlY1ctQ1BybGlGV04wMTVjQW9lS2l6OGZ1R0g5Y2l4bUdNUE1UV2xqbnNESFlraHBraWlXVGxhUUItVGNlNm85dmw0MG82Y1hTVXhIR2ppOGVQcmwwSm5NR0VtSEg2UjNTZGlMZmlUSGhVMDNIdS1BYU9GY3ByZUYxakgxSkhPZ0Nkc2Q5bjUxUDFHc3VxSlZwLUh6N2hsRks0dkg4aWhFSQ?oc=5",
+    "time": "2026-12-16T16:06+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminium cash bid drops nearly 10% while three-month price falls to $2677/t",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONG55Z1JtQzVLV01TXzV2YmV0TG40UUVfejZqYUdoWkVfZjhDdmJ1bmpxNXlfRm1jODQ5Z2p4eFE5NktnSlUtN2FqTEIySDVaNHNvdG95X2lGRjl5UTVDN2NCemdOZl9fUTdIMEZSdi1uRzUyX0JwZU44MGpUTGptMlNWZXo0NnNyRHBfYmNPSGNLZVd3eHpFaHgxZG5lWlptMWRUbXcyUHhFbEI0ZDF0d1dNYnkyZw?oc=5",
+    "time": "2026-12-16T12:26+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Macro Hawkishness combined with forward easing, aluminium price weakness pattern continues",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU3FBcWFiekJqZ200LVl4YThZY1VpbkRsVjFVd0pPdWdtY1BmQ0FaTXlwbXA1cHBSNXhNV2RlVE1RV0dDbEs5LWxVVFlmRy0tUmI5bHV5Tm1DaEJpeElGWUw3Z1VDMUNOVUlWUXRMWE9ZV1U3dnRLa0tnSVg0clBESVlIZHFtMjV0VnVpbEhkX19kMDc1aW9vRlFadDRvU0pvbkJWNE5DZjV1SC1EU09TZ2llbnVNVVBxZDc0RmFTSTJnVFRFOW5iMXFMejRZN040bTZHdnUyaw?oc=5",
+    "time": "2026-12-16T12:16+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Tightens Aluminum Trading Restrictions to Ease Squeeze",
+    "source": "WSJ",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZXJsQlJBTkJXZG8xclVQdjlzVVVYZDc0MkhXVElmVV9HZVNjZzFhYjNJaTBFcXo1Mi1DOUd3akd6eGQzVERmMmlEVHVEWVc1eTFCdzdZSnF3bG1GRUZfSlB1OUd0cFlQVDR5ZzBIQkx4TUNqNnF3TVFOdW5tY2lSekl3d2hycHRsWHFEYUc4TnA4VHJYdDNtMzFBcmR0V0RnamYtVHYtVG05NzBMMDVFdVp6Z3dDZw?oc=5",
+    "time": "2026-12-15T20:04+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Aluminium: LME tightens rules as supply squeeze persists - ING",
+    "source": "FXStreet",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMDA3dlNqVjBvT0Z1X01wa0dOc25XOGFwb2xKdzVKV0t6MlFmcS1DRzRGLTFMVzBvU3g5bVZRNzBrcTRBWlB4SWd3SHVtVWt6YTBwdk5kUVVWRDhoemdoRWZoeERPd1ZwWEVNRkhQdDhYcUo3ZzJsTnZkN2xTZE13T21WY05iSWYzOG5hQm4zRkxYVXZnaEIxUlJfTHlFNmk1MkRBRw?oc=5",
+    "time": "2026-12-15T19:21+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminium cash offer price rises 3.2% to $3,071/t as opening stocks fall to 209,425t",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTXJJbWVXZDd1dXc3ak9iN0N6X2thT203dnBtdUtpaUpudWlhXzV1UExPbFA5dUFpeEl6OF8zeUgydXA4ZGJkOG5vYXY5M3o2aUVJbXhTMzFMNE1OWFhueEp6M3FVOXVydWNfdXItcDlPQVhaOUswVmVtRDNmTEU5VFdmRTZoZmUxUmw0dWxQbFQzeU5VUFhiMFV2eWVIdDF2NEdYbkh3V3ZVa3k3VGFuMnViZHdmNEtFUl80WWgxZkg?oc=5",
+    "time": "2026-12-15T12:38+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Bears' momentum continues to grow, aluminium price center shifts lower",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVWVtc1c4aUJxakhaQXJTcHdFeEpCYkZxdnJNVmZPUkZMSU1kOFhpSFZwOUd3b2lOYVpHamF4WGMxX0hPaDFmLXBQeFBnWWh1NGlJR1IyYlc5cWNsV3dPdDlpU1JPWkVvREZka1YwejdFaVcwV2I5M3hUcVZ2a0lZY0QxQkhYZ3ZQVnoyRVJFUlNaS1V4TTlzekE5RWRYT205SHp2dkRCUmVGSm9SczVBZ2lENFdxeUQ5Znlv?oc=5",
+    "time": "2026-12-15T12:18+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME widens action to calm squeezed aluminium market",
+    "source": "Mining Weekly",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0RlOWdVU0d2cmtoTUlDSWxKNzh4RWVsUW03WnEzTjFqM0hUMUdZazFNbGVfM1E5Qmg0RkN1UEdVakF4dE5QMlM5Z3EzVUZWX1VEME5sYXEtVk1ERTdpX3Z4OWdtX19PTGZJemVESEZMYTF2WVZIUzZtS2xxY0p5WHlvbnR4WmQwcWNuSWpiSnk2UjVGNlRrZ0NLSjlhS2dH?oc=5",
+    "time": "2026-12-15T05:06+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher",
+    "source": "ChemAnalyst",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5",
+    "time": "2026-12-15T03:05+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "COMMENTARY: Aluminium market has sleepwalked into current LME crisis",
+    "source": "Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSlgwdlFmVTNoWDJWVEl1XzJfMDVFb19KVTFiR0pHSW5MZXVjaXg0azFKeVEwRjN4ZUl5cmxoV0lucnpOTzZRNmRNTWVYTW9uSzFQS00xbEJMa0VfdmtzUGRHcENpc3dvd1JZcnBCLXdIV3UtdF9LLThmMXo1VWJZMWQzaFZ5SFV5eEZKMkdteVdlZnlmejloMzUwTENmVV9TRlBWVXlvbV9MbWR4akR6aHdkQzNYRm5xdGY0M2hZdHdBY00?oc=5",
+    "time": "2026-12-15T02:36+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Aluminium market has sleepwalked into current LME crisis: Andy Home",
+    "source": "Livemint",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOWhqT1hBd0F3d1N1a3ctcHM0Z3hpQmFyb3hEZkVuSlA2WDNsb1B5UV9iMWw3cUJRMmhkS2VJQm1kd3d3QzB2aHZ0NVNjenlISE1paV9ONW1EZldDVWRPYloyX0dqU1FiekYtUWEwOXEyRUVVRmt6Yld0enc4dTJLTXhJMXRxR3N4MWg5bWtJNU5Bc2xJbHhzNF9oZFJGdVRRVkpXQV9JREFUeC1UN0M0c1JCS29IamhET1E?oc=5",
+    "time": "2026-12-15T02:34+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Makes Third Market Intervention to Rein In Aluminum Squeeze",
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUhMcGhrLVNVazhvQ3lKelVFRkpRQUZNYXFpSm1HN2xwWW9HYnlFck1oM2FaVFR2bFBjYUhzUEJsSERZLTFFYTZQN1hpR1pIZm5jcDlxMUtIcVdpOUh4UmF5ajRuSmhqZjdCb1E5aVg2TF9tVGRSTzFLUWg4TWI4T2JvemRoMkk3ODc3MXJXVHU5Y2dId2dRclBqVjA5aXZVVDlzdE9PMU15OWNiSGNLR2UyM2E?oc=5",
+    "time": "2026-12-15T00:09+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Watch LME Puts the Squeeze on Aluminum Prices",
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeGRmNWp5OVhZT3M0VEN2aXFoZkRXc09aSEtzVUdEbDhhVlBSdWlrY25XLVZqSW9FVG56b2YweUl6aGd5RnpBaUJlMjJxVFhFMjVLalFseUxTRlBiTFVQRlVEbmRzbFdaT0VSZDlGX2FUVkFWOWdiaXMyNjV2OGhCYVNFWVQyeGx2WldMYUZqLWVldmV4QVE?oc=5",
+    "time": "2026-12-14T23:57+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Aluminium supply shortage worsens despite LME intervention",
+    "source": "AzerNews",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBeVJxYWdqaXRqbnluTjF6WWhUVFlRVWNHazNaODMwNnhURE1nSTlndFRqZS1TbG5LZW1CR1o4ZVA1UnktWThWdm9yQUJ6ci1IdFoxUkZrVQ?oc=5",
+    "time": "2026-12-14T23:39+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME widens action to calm squeezed aluminum market",
+    "source": "Mining.com",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU2RLMFVVNWxOTFI2VkhlU004T2RPSGVJcGVwVjNUNTk5V2kzTW1IOEpXVkhwOGpTSG9feGxtV1VCM3l1dVZaZzdtd25Kb3drMndkRDdQbE9oRHp4ZDZRdXR0cENoN1B5c3g2WjNxbFNJZ3M4cFdsVTRyc05WSzJiTlNSVUk?oc=5",
+    "time": "2026-12-14T23:05+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Aluminium price drops 0.71% as LME market pressure eases and Indonesia boosts production",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSTlubVZER3BWeVNqRFBOM2htUWpkbHdURXlEUzhZZUtiNW1kWXdnOVJIaVFTMnFhc0tNREUyS3U5b0hqcG9aUHpPMlpBSGYtTnA1TkNKSjE0N25UdHJraGRyUGJaVGpjSlZLemRnRWZETnlGa1p2VVVnNUY1UFloVkxQMDJMd0NFTE42aEFHRVRmMm11RFRFOXliTUk3ZU5fbVJyM1RpX1NWTGZCRWtDYnY1TTgxZWg3ZUtVTDBHUDlFUQ?oc=5",
+    "time": "2026-12-14T18:43+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Aluminum Falls for Fourth Day as Supply Outlook Tempers Squeeze",
+    "source": "Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTi13MWhWdElJTDdGZTdaZ2JISTJocFdwX0VoUVVjUVpFWFZ5RjBmNkt6Z21qc1pTX1hyaV9Da0hRR1BGQlcyaS1IT1RhZVh6S1pXYVBDX1J3cFZIRzFDMnRJU2NhUXJTWE50Z1FFZTJ2NUctZ3ZGNm1xSXRjTE5nOEgtbjRBX2hXR0I3Y19kYlQ2djAzR3cwUjdTNVl2cU1CeTZMWmdrcHR6WFduU0VQLVpxZ1U?oc=5",
+    "time": "2026-12-14T18:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminum inventory shrinks in November",
+    "source": "Construction & Demolition Recycling",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcEFiMVRQYlNEdExQUzNFUEpUeXZsNEJsSGREcDZfRGx5QWdmZlRNcHlQUE1uU0JmTVN2d2hRSjdvUWcxaWhBNjhSc09iWUxhRU9TS0d6d3FlLU5Bb2h0azZhWVVwYjRINjRueGhDS0k2cWpiMXRqak9zQWpKUzc2NE15eVlGY2hTNEhNMEYwUXhMenBPc3dsMm5saHdXWHYxaE12RGRWWUd2OWJVUS1R?oc=5",
+    "time": "2026-12-14T15:52+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminium price falls 3% with stocks slipping to 210,000t on Dec 11",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOemRESjJJbExNTGlrZmxlOUQ1czdKemJlVUVWTXJSMmpIdWhaRjJOeUFudEtRQ2VDTGVQOGdjZjJuQnlUblZjd1l6aHhiUlpOOVlDdUc2V01PT2ZWSVNJRmtHVU4xOGsxWTR1RXBQTDU4LVA4SFVJbHhHdnEwNTI2bjZVMGEtMVFvNWdhS1NXTFVwUEx3QV9jWDg4dkxGSUM2RVlDbm5TcVVfUXM?oc=5",
+    "time": "2026-12-14T12:43+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "The LME aluminium market is under fire as physical premiums fall and backwardation surges",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMmhaMXFZRWZ6Wl9WdzQ3VXBkaHB5UDdjd3d5OG9lY3pwQXEtV0U0alN6R3ZfOFd0QU1NWHRITmlZb2FlTlNaa05iZUpiZ3pGRVdlX3E0X0RKLXhpZ0ZFZ0NrN2JBNmhNR3o5MzFSYld1Vk5ES2J6bVZjQjR6R1lTOWNaUGJTUzJ3bmszaWtfUmJrUFJUaHIxUFlHaFFlNWJCTy1iMVR0dmQ1STJ1MGlRYWV2S1dUNE1BTm93ejRkZENqTkhC?oc=5",
+    "time": "2026-12-13T11:45+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminium stocks fall 5% in November, with Russian metal holding 97% share",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONGppRlJNeUFYREhoYUl4T1BlYTFYX0t0UFFtM3czVURET1FlWUJ0OGZST002azB4Y3FMd0ZrQ2Nsb2x4MXNvQ2ZzcS1VMHItdEpxbFpyWnFveXZKYTBqWHlWbjRyX2lUaHhQWEFLZG5ZaEtPUWZ2eGJiRTQ4TXZ3TncxY3dsRTd1QWVWTGN2VVVSVFJhcVVfMWlVa2ZYR0VVOWdPeFFTalRyYWd0d3NVNDVB?oc=5",
+    "time": "2026-12-11T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminum market not functioning, execs say, after latest squeeze intervention",
+    "source": "Mining.com",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLXQ3MkJJTzJBSld1eHladXNncnJfNVBodHFmV0dQNDJJSUE2QzhDcTRmQm1sRmFtS3NFdmtZTVRxWFBKRnl2dzItNEpqTGJEWjBLaE9mSDZBR3I2Ym51Q1JEYVZJQ2hmT1dZa2tkOTA3dFRIb1hkX0ZiN05PWlRlbXlrQXhBRldEWktYYzFFcldEZ0FRa2l1dURHUlRUaEMtbmFzR0xOMkgwT0k?oc=5",
+    "time": "2026-12-11T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME aluminium cash bid rises $101.50 as Asian reference price falls 2.06%",
+    "source": "AL Circle",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYjJRaXZxT3M5UTl3UTB4NjNMRjBFOFVBRWg5ZEs5bDFvQ1FoME9Qa3RFeXFLbkhiYWVzWGYwYV9VQnlZNmQ2X2dNeGxUdC03V2tRcmxHbnJEM3AyZFZzVHJ6WXY2Yk00Q2p2RXpqaUMwTHZDX3RjNTI1YTFqRXZEeHgyUUdhQlJLaFY2eEVJVEhOeGZiYTJtQW9PaWs4RnFxd0k5cGpPdHNxRjNr?oc=5",
+    "time": "2026-12-11T12:22+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Intervenes in Aluminum Market Again as Squeeze Escalates",
+    "source": "Bloomberg.com",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS1BPOHVNYTdKSE1jbWlSeXFNYkZXam1oMXNHY2V4aUVmbzUwOGI4SHRBYnJZcFNrTlQtZWZaOG5RYVpwRGlJNnl2NEZ3eUtFUW56eGFuYS1ycncwVVBGeVNEMFFQVElfbUg5UUVmYkM0V2Z4NS1kSEVudlEwQWthckprbWdwRFYtNGE3SXZZcTQ0cVFROEcyQWh4bDBCRkNwanlzQ3JsNGc1S3cxVGJ5ZQ?oc=5",
+    "time": "2026-12-10T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME takes further action to calm squeezed aluminum market",
+    "source": "Mining.com",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXphU2JxQjdhNGpIb0xpZ09wLTBhSkRzQlVnWDlPYlpHaHFNVFUxWjcwQnFoRzB5RmhCYnlpTHZNS0M3aE14YTNVS09HZ3dQTloyQS1sOEpKWDk5R2M0Q3BiTFRQQU1XRG83NWFFMC1kZVdrUDZJaGNuUDBlQlhiWU1NaWxiRzQzRklYLWlR?oc=5",
+    "time": "2026-12-10T15:00+07:00",
+    "lang": "en"
+   }
+  ]
+ },
+ "Zn": {
+  "source": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Zn_cash",
+  "daily": [
+   {
+    "date": "2026-08-14",
+    "cash": 3875.0,
+    "three": 3763.5,
+    "stock": 88000.0
+   },
+   {
+    "date": "2026-08-17",
+    "cash": 3855.0,
+    "three": 3768.0,
+    "stock": 86825.0
+   },
+   {
+    "date": "2026-08-18",
+    "cash": 3795.0,
+    "three": 3724.0,
+    "stock": 86525.0
+   },
+   {
+    "date": "2026-08-19",
+    "cash": 3750.0,
+    "three": 3652.0,
+    "stock": 95050.0
+   },
+   {
+    "date": "2026-08-20",
+    "cash": 3865.5,
+    "three": 3743.0,
+    "stock": 94400.0
+   },
+   {
+    "date": "2026-08-21",
+    "cash": 3980.0,
+    "three": 3824.0,
+    "stock": 93125.0
+   },
+   {
+    "date": "2026-08-24",
+    "cash": 3985.0,
+    "three": 3840.0,
+    "stock": 93250.0
+   },
+   {
+    "date": "2026-08-25",
+    "cash": 3987.0,
+    "three": 3853.0,
+    "stock": 95050.0
+   },
+   {
+    "date": "2026-08-26",
+    "cash": 4107.0,
+    "three": 3933.0,
+    "stock": 97325.0
+   },
+   {
+    "date": "2026-08-27",
+    "cash": 4107.0,
+    "three": 3890.0,
+    "stock": 97875.0
+   },
+   {
+    "date": "2026-08-28",
+    "cash": 4070.0,
+    "three": 3930.0,
+    "stock": 97950.0
+   },
+   {
+    "date": "2026-09-01",
+    "cash": 4115.0,
+    "three": 3937.0,
+    "stock": 99125.0
+   },
+   {
+    "date": "2026-09-02",
+    "cash": 4000.0,
+    "three": 3877.0,
+    "stock": 100525.0
+   },
+   {
+    "date": "2026-09-03",
+    "cash": 3995.5,
+    "three": 3868.0,
+    "stock": 110500.0
+   },
+   {
+    "date": "2026-09-04",
+    "cash": 4087.0,
+    "three": 3930.0,
+    "stock": 112175.0
+   },
+   {
+    "date": "2026-09-07",
+    "cash": 4157.0,
+    "three": 3975.0,
+    "stock": 113100.0
+   },
+   {
+    "date": "2026-09-08",
+    "cash": 4110.0,
+    "three": 4004.0,
+    "stock": 115375.0
+   },
+   {
+    "date": "2026-09-09",
+    "cash": 4186.0,
+    "three": 4036.0,
+    "stock": 115675.0
+   },
+   {
+    "date": "2026-09-10",
+    "cash": 4105.0,
+    "three": 3962.0,
+    "stock": 111350.0
+   },
+   {
+    "date": "2026-09-11",
+    "cash": 4015.0,
+    "three": 3872.0,
+    "stock": 109575.0
+   },
+   {
+    "date": "2026-09-14",
+    "cash": 3951.0,
+    "three": 3809.0,
+    "stock": 109550.0
+   },
+   {
+    "date": "2026-09-15",
+    "cash": 3922.0,
+    "three": 3794.0,
+    "stock": 111225.0
+   },
+   {
+    "date": "2026-09-16",
+    "cash": 3937.0,
+    "three": 3837.0,
+    "stock": 112675.0
+   },
+   {
+    "date": "2026-09-17",
+    "cash": 3941.0,
+    "three": 3862.0,
+    "stock": 114250.0
+   },
+   {
+    "date": "2026-09-18",
+    "cash": 4010.0,
+    "three": 3913.0,
+    "stock": 115300.0
+   },
+   {
+    "date": "2026-09-21",
+    "cash": 4018.0,
+    "three": 3931.0,
+    "stock": 116850.0
+   },
+   {
+    "date": "2026-09-22",
+    "cash": 4006.0,
+    "three": 3938.0,
+    "stock": 114725.0
+   },
+   {
+    "date": "2026-09-23",
+    "cash": 3949.0,
+    "three": 3893.0,
+    "stock": 114875.0
+   },
+   {
+    "date": "2026-09-24",
+    "cash": 3981.0,
+    "three": 3915.5,
+    "stock": 123200.0
+   },
+   {
+    "date": "2026-09-25",
+    "cash": 4060.0,
+    "three": 3952.0,
+    "stock": 121600.0
+   },
+   {
+    "date": "2026-09-28",
+    "cash": 3957.0,
+    "three": 3852.0,
+    "stock": 123475.0
+   },
+   {
+    "date": "2026-09-29",
+    "cash": 3977.0,
+    "three": 3871.0,
+    "stock": 123550.0
+   },
+   {
+    "date": "2026-09-30",
+    "cash": 3954.0,
+    "three": 3842.0,
+    "stock": 121600.0
+   },
+   {
+    "date": "2026-10-01",
+    "cash": 3834.0,
+    "three": 3766.0,
+    "stock": 123975.0
+   },
+   {
+    "date": "2026-10-02",
+    "cash": 3798.0,
+    "three": 3733.0,
+    "stock": 123750.0
+   },
+   {
+    "date": "2026-10-05",
+    "cash": 3774.0,
+    "three": 3714.0,
+    "stock": 126975.0
+   },
+   {
+    "date": "2026-10-06",
+    "cash": 3803.0,
+    "three": 3766.0,
+    "stock": 127275.0
+   },
+   {
+    "date": "2026-10-07",
+    "cash": 3799.0,
+    "three": 3756.0,
+    "stock": 127750.0
+   },
+   {
+    "date": "2026-10-08",
+    "cash": 3781.0,
+    "three": 3737.0,
+    "stock": 127425.0
+   },
+   {
+    "date": "2026-10-09",
+    "cash": 3840.0,
+    "three": 3781.5,
+    "stock": 126850.0
+   },
+   {
+    "date": "2026-10-12",
+    "cash": 3811.0,
+    "three": 3760.0,
+    "stock": 132850.0
+   },
+   {
+    "date": "2026-10-13",
+    "cash": 3821.0,
+    "three": 3756.0,
+    "stock": 138400.0
+   },
+   {
+    "date": "2026-10-14",
+    "cash": 3803.0,
+    "three": 3749.0,
+    "stock": 144125.0
+   },
+   {
+    "date": "2026-10-15",
+    "cash": 3724.0,
+    "three": 3681.5,
+    "stock": 151050.0
+   },
+   {
+    "date": "2026-10-16",
+    "cash": 3739.0,
+    "three": 3699.0,
+    "stock": 158275.0
+   },
+   {
+    "date": "2026-10-19",
+    "cash": 3776.0,
+    "three": 3737.0,
+    "stock": 163050.0
+   },
+   {
+    "date": "2026-10-20",
+    "cash": 3736.0,
+    "three": 3695.0,
+    "stock": 166325.0
+   },
+   {
+    "date": "2026-10-21",
+    "cash": 3771.0,
+    "three": 3724.0,
+    "stock": 167825.0
+   },
+   {
+    "date": "2026-10-22",
+    "cash": 3727.0,
+    "three": 3692.0,
+    "stock": 167075.0
+   },
+   {
+    "date": "2026-10-23",
+    "cash": 3790.0,
+    "three": 3726.0,
+    "stock": 167025.0
+   },
+   {
+    "date": "2026-10-26",
+    "cash": 3900.0,
+    "three": 3797.0,
+    "stock": 166950.0
+   },
+   {
+    "date": "2026-10-27",
+    "cash": 3927.0,
+    "three": 3830.0,
+    "stock": 165650.0
+   },
+   {
+    "date": "2026-10-28",
+    "cash": 3960.0,
+    "three": 3870.0,
+    "stock": 164625.0
+   },
+   {
+    "date": "2026-10-29",
+    "cash": 3980.0,
+    "three": 3880.0,
+    "stock": 162675.0
+   },
+   {
+    "date": "2026-10-30",
+    "cash": 3955.5,
+    "three": 3890.0,
+    "stock": 161275.0
+   },
+   {
+    "date": "2026-11-02",
+    "cash": 3935.0,
+    "three": 3861.0,
+    "stock": 158575.0
+   },
+   {
+    "date": "2026-11-03",
+    "cash": 3869.0,
+    "three": 3810.0,
+    "stock": 154350.0
+   },
+   {
+    "date": "2026-11-04",
+    "cash": 3875.0,
+    "three": 3840.0,
+    "stock": 150450.0
+   },
+   {
+    "date": "2026-11-05",
+    "cash": 3877.0,
+    "three": 3842.0,
+    "stock": 148225.0
+   },
+   {
+    "date": "2026-11-06",
+    "cash": 3759.0,
+    "three": 3735.0,
+    "stock": 146875.0
+   },
+   {
+    "date": "2026-11-09",
+    "cash": 3754.0,
+    "three": 3724.0,
+    "stock": 146375.0
+   },
+   {
+    "date": "2026-11-10",
+    "cash": 3768.0,
+    "three": 3734.0,
+    "stock": 144975.0
+   },
+   {
+    "date": "2026-11-11",
+    "cash": 3794.0,
+    "three": 3746.0,
+    "stock": 143575.0
+   },
+   {
+    "date": "2026-11-12",
+    "cash": 3760.5,
+    "three": 3722.0,
+    "stock": 142625.0
+   },
+   {
+    "date": "2026-11-13",
+    "cash": 3745.0,
+    "three": 3705.0,
+    "stock": 142625.0
+   },
+   {
+    "date": "2026-11-16",
+    "cash": 3848.0,
+    "three": 3715.0,
+    "stock": 141275.0
+   },
+   {
+    "date": "2026-11-17",
+    "cash": 3776.0,
+    "three": 3661.0,
+    "stock": 148375.0
+   },
+   {
+    "date": "2026-11-18",
+    "cash": 3732.0,
+    "three": 3600.0,
+    "stock": 146775.0
+   },
+   {
+    "date": "2026-11-19",
+    "cash": 3714.5,
+    "three": 3536.0,
+    "stock": 146200.0
+   },
+   {
+    "date": "2026-11-20",
+    "cash": 3670.0,
+    "three": 3502.5,
+    "stock": 145675.0
+   },
+   {
+    "date": "2026-11-23",
+    "cash": 3630.5,
+    "three": 3488.0,
+    "stock": 144650.0
+   },
+   {
+    "date": "2026-11-24",
+    "cash": 3665.0,
+    "three": 3508.0,
+    "stock": 143425.0
+   },
+   {
+    "date": "2026-11-25",
+    "cash": 3520.5,
+    "three": 3394.0,
+    "stock": 143450.0
+   },
+   {
+    "date": "2026-11-26",
+    "cash": 3646.0,
+    "three": 3523.0,
+    "stock": 143325.0
+   },
+   {
+    "date": "2026-11-27",
+    "cash": 3677.0,
+    "three": 3565.0,
+    "stock": 143050.0
+   },
+   {
+    "date": "2026-11-30",
+    "cash": 3715.0,
+    "three": 3592.5,
+    "stock": 142475.0
+   },
+   {
+    "date": "2026-12-01",
+    "cash": 3707.0,
+    "three": 3602.0,
+    "stock": 142475.0
+   },
+   {
+    "date": "2026-12-02",
+    "cash": 3711.0,
+    "three": 3602.0,
+    "stock": 142650.0
+   },
+   {
+    "date": "2026-12-03",
+    "cash": 3525.5,
+    "three": 3519.0,
+    "stock": 142275.0
+   },
+   {
+    "date": "2026-12-04",
+    "cash": 3538.5,
+    "three": 3541.5,
+    "stock": 142100.0
+   },
+   {
+    "date": "2026-12-07",
+    "cash": 3506.0,
+    "three": 3510.0,
+    "stock": 142525.0
+   },
+   {
+    "date": "2026-12-08",
+    "cash": 3481.0,
+    "three": 3480.0,
+    "stock": 144225.0
+   },
+   {
+    "date": "2026-12-09",
+    "cash": 3503.5,
+    "three": 3497.5,
+    "stock": 148075.0
+   },
+   {
+    "date": "2026-12-10",
+    "cash": 3550.0,
+    "three": 3535.0,
+    "stock": 147850.0
+   },
+   {
+    "date": "2026-12-11",
+    "cash": 3495.0,
+    "three": 3470.0,
+    "stock": 147575.0
+   },
+   {
+    "date": "2026-12-14",
+    "cash": 3421.5,
+    "three": 3413.0,
+    "stock": 147500.0
+   },
+   {
+    "date": "2026-12-15",
+    "cash": 3401.0,
+    "three": 3395.0,
+    "stock": 146600.0
+   },
+   {
+    "date": "2026-12-16",
+    "cash": 3431.0,
+    "three": 3425.0,
+    "stock": 145550.0
+   },
+   {
+    "date": "2026-12-17",
+    "cash": 3545.0,
+    "three": 3517.5,
+    "stock": 145550.0
+   },
+   {
+    "date": "2026-12-18",
+    "cash": 3536.5,
+    "three": 3523.0,
+    "stock": 144700.0
+   }
+  ],
+  "news": [
+   {
+    "title": "Smelter Losses on Production Widen; November China Imported Zinc Concentrates Volume Below Expectations [SMM Analysis]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNRXg3X3R3QmRNQjJ3Vk1JSjlyUFczR0xUUGpCYnY1SHdHemVqUU1KZEhkMGQzVVdKVDlGMER3cVI1M0tMX1RoMlVyaG5zcW1wb1hjcXZQUUNZRVNQSTFLVlFKNHB1cUpHTjZXbzdMYTROZEtwd1JWSzY0NjRianhJT05rdDdFVl9mN1NSWHJFT3Rkb0lxNm96U2xDYXEzNGhZLVhlLV9TdGtVMl96MUpQWk1veUpkQXVwUmduZ19OOXEtVmJZR3RzemdGeUZycVpyUGlMN3MtemZndVc0NWpReHVfVEk5VjFLVG9GSU9IT2pwX0RVcVBKMjZVQlhSMDFFRHFReDB3b2Fvb0JZSjRrTHFqZFJGZlF2RlE?oc=5",
+    "time": "2026-12-21T16:33+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Nov Refined Zinc Imports and Exports Pull Back in Tandem, but Net Export Trend Remains Unchanged [SMM Analysis]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORVhSRHpfdkVKYmo2YWRfQnoyTC1QdWZtS0FMVnZyLW03OVVwVkpJbGpqV1RuU1VJck9fMTBsdjdUU21UYlIyUk9nOVhzTlZsekZ5VUNGdGM5QzNZTVNKMUpSYml5Y2Q5SnNpalJENGhWRi1ndW5RTjh3eTY3Q1NNSFBwSTljUTUwQy12enVzOXBVcGl0MzhZUTVTeDJQUVZaaUlXWWJjSGFfSm5mRWkxUUIyd3ZBWHNFM1dWSlkyeWZXR3VkMmk1U081ZS1ka0lIU0Q0YnFtZzR4ZVBuNGNQb3JiLUxhdlJMUGhpbE1uN1R5MFNLeVNZN2I4STFVbC1WTGgwU0hBaC0wVTczRmRpZw?oc=5",
+    "time": "2026-12-21T12:19+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Crude oil weekly gain exceeds 4%, metals mixed, LME aluminum and LME zinc strengthen, coking coal and coke decline, gold and silver fall for two consecutive weeks [Overnight market performance]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQSkd5NUN3cDl1MUpWV3JFYkx2OHVqdExSYjF5b3VxX3Z6cFp1MnV6VUxiT1B2U2puLWRvLW9vQmp5aHhWdHVWMnh6WGNqVGxUWDdLYnIyWmo3M3Y1TlZZSnVRRHBHaWYzd3dWNGh2SUF2RTVnWDh5OTVhcWE1WlYwSGxVNlhhbTRsY3dNQlhmN0ZmaktZbWV0VmhZNkdzeTZhZUY2M3ZodGVBZW5QYzFCWHhmM1NlT1Z1bGVMYVo3Wk1WbjVmWEE1RnlYWndrb2RuOFdhMVNYdnpQNVVhSFAxM2xxRUhEeHQ5Z3FZSElmNmdPcnVkODN4Nnc1bkRxWW5oelpBTHNlV0NLOTlSUWdGdVhldU1HWmYxSWRIMFZEcDZSbmdXTW96Mi1td2FyZVV3Q0g5Z2RSNGNNc3A4ZU01eVJRdkdNWkduNVNlOG5admM3RGhkZi1yQmNfUlFsQTJRallSdi1najBlQ2tZNEZmSm1zelBuOXRs?oc=5",
+    "time": "2026-12-19T17:55+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Why zinc slid 7.5% in two weeks to $3,431 even with Nyrstar's Budel smelter switched off",
+    "source": "kalkine.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRUNJcmVNQXZ0RHctRkxyY3RaXzlKSzNxdnJ3VjdpNWphMXVoZ2ZnT1BnVGl5OHFiSlZKS3JpVjMzWDQzVTFrd0JCcXhsVnJKdnhES0FyVjZjaHZmenV4NDJyZkxFQnUxTHBDSVNWem1BekQ2aTFiV2ZPRmpzSEJRM1R5enRpOG1DbFVmcW1FTzFPXzNUQWstTUU0V1FIdHlsRnZ3eTBXTHB1T2F4bmZ3MXROUDB2MGdzUW55dzk4RHA?oc=5",
+    "time": "2026-12-18T13:14+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Zinc Prices Reflect Construction Demand, Mine Supply and LME Inventory Signals",
+    "source": "kalkine.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYmFuNm9kVFZ5QUFlUk5UNUEyTnYzdDVfREJ4R1VJQzg1QXpWU3dTYmNhb2xYWDh3WDAxTlBDZFhQTDFJY201U1BLazgzWHZmd0RRMkxaeElWTWdicGI1T3BaNURVQVVmQlMwd01FVkhLM1FHSlVINEx6Sjc1SEZGNzdOVDM1VHBsaVRGWXBCR2trVG92M0RSbk1saGJGXy1kc0dpejIzd3o4NjRYN1VfUkowMjhuXzd5?oc=5",
+    "time": "2026-12-17T14:31+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "How zinc extended a 9% gain for 2026 as cash rebounded 0.9% to $3,431",
+    "source": "kalkine.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPd3k1UktPSjZUaVNZMjM5dHBMTjhQVnhGSXFSLXhpVXN3NGVMSXRReHJJdXBtLXlFYzluU3RuVFhTSFBmVjFyS3ZVbUJrLXJ0VnAzeFBsT2NpT3NaOWxXNV90OGFjQmZUM0JqeWhNVXNnN0RLMFlEMGRIT1FIdThGbG1rY084U1YwWGw0Q01qRU9hR1F3MDlnMHhoMEpLVExFNV84Ymp0QQ?oc=5",
+    "time": "2026-12-17T14:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Metals fell across nearly the board, with LME copper and tin, SHFE copper, and NYMEX silver dropping notably, while LME aluminum and zinc, along with SHFE lead, zinc, and tin, led the declines [Overnight Market].",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxNS1lQcXRmdjlfTU5wZEF1N0Uzd3hpY3FzM1RtUjhKMTVUa0NJNU9kYWJlNEFhakNHdEpUZGttZVhtTldJeklOV3dqcWg2WkhpZUFRZjVxOTJUWlhiWGs2bXg1LWZQNEZ4UnFUd0lFdmwtMVF5NlRBZGpVR0FTc3IyM1RJb3dmY3FLVERCbUlBTmxkdDVrUC01aGN0NVp2aVpzalBBcmxOU2pGYzJYOWNKeHV0ZzNRYzZqUkZNblpCaEpER2ZHakFOclhDbVNCQlV6NTdCaFZ1YUtYRDY0eFRYZjBCQm01VWc2WjVnRXVsY0lraVBlRlFtdmpPcDFNZnZkemU3a2JDMk16cHJiQmJxeGpWWDltdmZMSzRjQ29yMm9OUlozMFRlTmpvVHYyNVU4anBnSnVxRmIweWtKc0Z2dFF1UFY5QzM3cDhLUHhiWGZONS1mREljRkQ3QW1uMG9HN0dVdG1sMmFMSjc3ODlRblRqbWRfamtTTXQ2Z3ZGM3p0Zi1HLU5VZWF1Q0g?oc=5",
+    "time": "2026-12-15T07:32+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME Weekly Roundup: Aluminium Extends Slide on Supply Recovery; Copper, Zinc Weighed by Hawkish Fed; Tin, Nickel Edge Higher",
+    "source": "ChemAnalyst",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaDJLam92STJUUHgtUDQtellNZktGNDQ5Yk9NUW1aTGZxM25RSm4wM1JrT3JDenhUS3pZRGh0dTV2TTM5dlQxTVBDMXUxMjFLekp5VHNCWjNtVl9pNmRPdGVxQ21pejJpQ2ZBYnl1RU5EOWlUQVk0MUtfakF2Q29CX1IwWC1weGgyVlB2bmFEbGhZUFRpQUcyajYtQlZHVVZPOFlqbGN2clY3SFlaS1VhSw?oc=5",
+    "time": "2026-12-15T03:05+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME zinc prices weaken as inventories rise; smelter margins remain under pressure",
+    "source": "BigMint",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUZLUVZoU2s2X2MyVFlMeEc1TERvRTBBcVZxdkhmZnl1QndPVHlWUUJXZHBTUldfcUZxalVzczYzYVRNWkx2eTFxckVDQ2Yzclc5SUNsU0pTSWNiRTd1bnlud2hDWFAxdmkwM3RGbkNIVXN1dlY2c2Z3Y0hTUl9PT3lfYVZ1WmVLcWJCa25aNkhZaUxvTTdsOWdxSHR1YVRkbGNhTmZHUzZjNGI1dktrN0F2VzBfSXA4T0tsdUxRRmlWM1Fj?oc=5",
+    "time": "2026-12-12T14:16+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Hindustan Zinc vs NALCO Share: P/E, ROE, Dividend and Q2 FY27",
+    "source": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBMVDlabHBFSkIta2dfdHJNblVNUUsxdEQtZzJsSVdaWG9XX0pfMGZqMWlCRHpXSkg5X21zTjVidUNTR0JQZlNyaWJxanBHOUJWcmNPU3ZoWUk1UkVfR0VoZE9vX1o?oc=5",
+    "time": "2026-12-11T12:55+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "How Does Hindustan Zinc’s Q3 Look Amid Falling Metal Prices?",
+    "source": "Trade Brains",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdy1OYmtuZHcwcDFxSm0yS015WF9seFFhQUFDUDluY0h2X2hNUHhnSzlIZVVpODZtN3FxQjkyaS14UXdrQTNMQlQzWTZXMktsSHBvNXhVMXZNQWZKSC1mSE5BbU5ZNjFUNzE0V0twbi1xOHF2cXBwc1hDUk5PcDROa1NaUzlYaWdTaXZXbVRneXJtUDYyMjVQOVhHXzd2LXJ1QUQzd1ZwRXM?oc=5",
+    "time": "2026-12-10T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "SciAps Welcomes You to SMM LZE 2027 (22nd) Lead & Zinc Conference and Industry Expo",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNT1lSTEpSSFAyZ041X3RpZnhoZGNwMzVOMkpVX0xTQVNiOVR6RXJjMU9PTUx4bGxfdWVZMUozQzl1ZGRVeGJoeEduZzRIVVBuZEdtWFcyT3ZvNTliZVNBOVFkMVR6Yk44VzlHM092dkU4NzM5ZXZmSlh3bko3X2tCblJHajdGUDI0YjU2UG5Cb0VBOEYteUpZN1htWlpINlZvZ1NPMHAxblRvOXBYWlo5dTNFb0VGWllaZThYVnA5SWo1OWdlMzRLU2FFYUh3emxMYnRZSERFZVdTMVRTenV3SnQwU0xwY2F0THc?oc=5",
+    "time": "2026-12-08T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "US dollar and crude oil decline, LME copper, LME zinc, LME tin, and SHFE aluminum lead losses; LME and SHFE nickel, iron ore, and New York silver post the largest declines [Overnight Market]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxPWC1hcEczR3Y5TFExcWFxcnNZSkRpb0Z4XzNLSVJ5WUJLTzlQU1NXVVo5TUJEQjVmNFNjOE5OVzZwWG5ielRuc0pQNkZQdE9LY3JKbFpQSkY2Vm9PRFlfSjFoZHRZbTlTTThMSnYwb2lCOVJnR3U1N3N3UkZTUnZSNzAwcXJwaVI3TUhJMHQxZVRjSVhyUDgtREdiMXZCci1WUXZ0ZzNKemNsMHpiZF9TUktJSTNSbFY0V3g3eVlsUTZxY2gtMHBnQWI2Z1JpRGlnZVZRUEdoZl9uRExEaVlJcUxYN2pGd1lPdU5aNFZTR3AtZ1ZoNGJZTUNtZi1PSkt6Rkt0YkRZWGEzY2RUQWxLYS1mYl9xT25RTzBwUEFGRGt3MkdTZ2lIN0lzeEtsUkZXOVdZUFZRY3VqR2laODFCSk1sc1dSUm51RldQbjE2dFJxUlc0dVY2M3AzMGNkLTB1aGV6ZDhrTEhZbVRoaE1iVi1B?oc=5",
+    "time": "2026-12-08T07:36+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Australian Supply Collapse and Budel Shutdown Add Pressure to the US Zinc Ingot Import Market",
+    "source": "ChemAnalyst",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUUhyQTN6UFByT3VKMDZ5aFpYcFdkWVU2NXFBc2dHMXZhLUc1R0Q3S0tCdmZSQTktWW5RN29ZVjVWRXJtRW9RaXR6QUU2SzVOMVo5ajVHaU9MWGNMV3AzTmEtajdTYXdvc0ItOE40TWJHTzRlZFVmbkJOUnItTFlSN1NtUzJEYl9YMzhUMUpRVVc5ZDY5X2wxQnZxVnI0NlpieXowVWJISUtqWldG?oc=5",
+    "time": "2026-12-07T22:25+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Nyrstar Halts Budel Zinc Smelter, Removing 315,000t of European Supply",
+    "source": "ChemAnalyst",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOG1WdXhpbF9weFZUbTBYUE9LUFFCR0VrY1ZEWE9yLS1mQVlvOHBDblVmLVZHejJCV2NmWmJSTktnX0pBSUdIWThsVVQ1ajA0c1pZMkhZWE9JaERERzU3cWdaWGtVNlNYcERKOGZoV3VZSW1ZYVgyMVJpb09ZMmkxTmtEbUxFOTZUT25PMmd0b1NZU3BYaWpaanl3b2dSSkkyTlVFNjhJeVhwX0lx?oc=5",
+    "time": "2026-12-02T23:54+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Op-Ed: Dutch zinc smelter halt deepens Western supply strain",
+    "source": "Mining.com",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVXhDd2xvZDV3Y3ZDc1REckY5WDBjTjAxd0FJaHpVSWxXWEd1V0NVUl8yYnB6MEFGa3JUOXNLcF9XT3M2b1RFVWNuZmJpeWlJb1BGeW9EeEltU185Q3ZuU2ltM01LR1JDOGlKREN3TU1QbjJ5LUF1allpMGgwWlluaGI3dENqYTFURlU2RE5sNlI?oc=5",
+    "time": "2026-12-02T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME metals rebound as copper, aluminium, zinc and tin regain investor attention",
+    "source": "kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNc2pjTVJ1azM3eUctdzdNYnU4MWsxZW1JYWtRN2s0RjI4X0RlXzNNZVBYNlAxNkZxeUd2T3BJNGU5VnVWenZqeFN1TnU4NVpra1NUb3lzVUViajhXQlRIcGwyQTlYc1ppNDNDR2JEaWJWYk9oWXdLVU9lV1p1ZkpwX3l2dDFMSkNOZFJHeFRFdWdlaDhjQmRfVlBEREJwYjlCZjM2OHFHMzR4cFZyTnExTWJzTGs?oc=5",
+    "time": "2026-12-02T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME zinc gains attention as European smelter economics and warehouse stocks influence the market",
+    "source": "kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUmJabjBvRUZPZ3ZkVndmM19FNDNzTUFWV0xtOUpMNFFwOTdzVGxSbUxpbUlyNGpEX1l6ZUhYZXJoUUtDbUFSc09MeHd2Q2R1YmpTajZlTWJ4c3l1R1pJMVFObllBSWZoNGJnQ0ZrczBsRmZxMmFFRFBxZlN5dGVYTXp2a0MzYktZQTY4VDBFVllkQXVkX0p1RktQUHB5Wi11OXk3WkFLdV85X2w3RmEwZHVOcDVCRVczdVJlcE5ESEFZZUlkMjd2UnljbDdxUQ?oc=5",
+    "time": "2026-12-01T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Top 3 Metal Stocks to Watch in 2027: Hindalco, Hindustan Zinc and NALCO",
+    "source": "Univest",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54WmplNFlHa2sxYWlDcGtnMEZ0U1dyUWY1M2x4emM2cEdWa0R2UzU2Wmdfa1h1eWw3U2oxUGxEd1hfZ0JmUVV4TWhoYVBtRUhxQTJ0YWo0YTFSekoyUzBkOQ?oc=5",
+    "time": "2026-12-01T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Nyrstar halts Dutch zinc smelter, pushing LME zinc prices and raising galvanized steel costs",
+    "source": "Yieh Corp.",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRk9kMTFJaU5WemExMnBUY1p2YkJWbmRyZHp5ZTVCeU9Qa185TXIwa3ZCMXhiSjJOYWc0YUt1eC1xZ0lpaTJHNEMwOWdnZ05IUlA0cjE1aHV0bDBjbUtqMjZkcGl5ZG1MZXRnLWtfaERjZVFtM01rVXVqTXBGTnhaTGMzU2pWNFZGYXJ3OTZqdzhLQ1FNd2JQazY0UzlkanBvbENMdkdzemxxSFA3MU1ZZFg0MmpEWHkxdjE4LXZtdzZRZUtsY3c?oc=5",
+    "time": "2026-11-30T18:20+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "LME copper closed down US$156 to US$1,2094 per tonne. LME aluminum closed up $2 to $2,790 per ton. LME zinc closed up $52 to $3602 per ton. LME lead closed down $3 to $1,852/ton. LME nickel closed down $80 to $15,769 per ton. LME tin closed dow",
+    "source": "Webull",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQdzVsak5JTFp5NFF5eDVzU1dHYk1WRmFiQllUdEcxZ0ZZN3dobm1NN2xvRFl5MlR2cElDdlhPZURncGlJU3ladVVRb3ZMRWJtaU1GbjREbXM?oc=5",
+    "time": "2026-11-30T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Zinc Near $3,550 as Mine Supply and Smelter Economics Drive the LME Market",
+    "source": "kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMTd2R0c3NWl5OE5YSkJrb3BLR2x1NUpjbU5DeHRxY1ZEOGFqUnA4bG82MkNYQmZjbnZ3UFJFOU15RHpZWVN0S2FMQmwtU0NReGZYcWFpeHpwVzZmYVdOa2U5VjBDcnRjb1RjZnhlQzhxQndqbGMxdUpWQ3NaRjJBaHVpUjdWTkdZTVktYWpUQjgxYjk0R2NQUXJRWnB0Y0lmY1haUXdPeUlsbVIxaGc?oc=5",
+    "time": "2026-11-30T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "UBS sees zinc above $3,500 a tonne through 2027 despite weak demand | LSE:S32, ASX:S32, OTC:SHTLF, JSE:S32",
+    "source": "Proactive financial news",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZElIcGF3dGZ1LTVZWHNBaXFBOV93ZVhqZjFveWF2RllXdTBWdDNCYTNmdjhDVndHSWZHek5xaWRrazE5eWRXbE5RZGhtOXlaZmlSSnQwT2N2azRmbHcwbGduLUFENWlUeUhWMUN2M3R1N3ZYd1VSWnFwekt2NkxSX20yM3VRMEdTWjF3U3pDdV9HVmtCV216NnYtUFJYdkJQUm9ibjZJUjRydWR2eDlrcGQ1UDNxbzdzeUU5UkU3d3I2UDFQRkZwbzdSY3pSOVhialpN?oc=5",
+    "time": "2026-11-30T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Metals broadly gained, with LME zinc, LME nickel, and SHFE silver leading the advance, LME copper, aluminum, lead, and tin collectively moving higher, iron ore falling, and crude oil posting a three-day winning streak [Overnight Market].",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxOeVhPaGp3QnBSMDRpWEpqQThMLUNuUzRUWWFSMG05M2FQRTVxVWh3QUY4XzRXQ21EVC1fMlZYVWdTT3JFd0JnV2JMTk8wdVFiQ3FuMl9vTUxXeWxHWmFteTNZaHpOSXl3X2tHeVMxcUlZWW45Z1gtbUVMMzRRcEg4cDJJNUpfRmMyNFpNTlRYSlFndTYxTmFXaFRrREdHS01YSHlQUHVqZVRuQnFqUS1CVjgxWVBkdk11TmhnWnJmZ3FkdVFfN1dIbGtjbW04b2t6LUg5YjRscHNtTllHM2N0ZTNxQ1hwVTBDSlVaakdHeDNrVTJxYUJ4QTFhMFZfQUFGdkRzNjJPS1diNy1MRzgtRkpkajFHYVFhZW1uMWhEcTVDeVphcHNtRk01ODNQZXgyYmNNUWplbzg4V1hBVjdpVEVfZ29uLTl4bUhSRWhGR01nb1BzOXk3TXBtQlRubkZjb3kwYnJXOVk4S0JzODVJR2xNc0hFLWZLelVpSEJOazhXbjhPanBwR01PZ2JtWlFyVm11aVM0Vm1hWHoyUllTbU9oV2pNTlRlcFc0bw?oc=5",
+    "time": "2026-11-27T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Copper price bounces, zinc price jumps by most since January",
+    "source": "Mining.com.au",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmdiQW1ITWxxUW5DYUZJdXpKbkFySkJoOEJFczBHSkpyUUFoM0ZJRGVoS3cwWDliZzNKeTdiYUs0WEY5Z0lHNzJfTGNhbGJaWmEwYXJtX3k4TXZyQTNVejl3X1V6NTN0UFJxRnV3Y3JmUXhtVmgtRVM2U1pidE95c2M5eHp6dko2X3c?oc=5",
+    "time": "2026-11-27T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Zinc Market: H1 2025 Sees Price Swings Amid Supply Surges and Tariff Tensions",
+    "source": "Investing News Network",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY0ZXSmhpNmxPejRPRjlzYXhqWWpDdWZ2akpybkZ1RVdGZWI4OWVlTlp0VWNBbW92VFlGc09melYyUFFtWmx3OWdvanlUaVB1UHdQLTlmeDZfZDdIeXNxUlFVYmJMTHpoRDlIMExGYlItS1huVllDZURQUW5fQzlSc2Z2M2JGcnJPbEZnQXFSTzFxUjVwWWJIMXI4RVRGZGVjRkNhNQ?oc=5",
+    "time": "2026-11-26T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Gold, silver, copper, and tin rally together as NY gold returns to 3,600; crude oil pulls back; metals broadly rise with LME and SHFE zinc and LME aluminum leading gains [Overnight Market]",
+    "source": "Shanghai Metals Market",
+    "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPaU55RWpOSWxQV1hyMFZTeUFFMm9maVBJdG5HT0w2NS1kblBEdjNkbjBKSUtpTHZmdFJvb3ZLb3FvQTJ2cmg4VnFCSDNVek5UYVdMT0o3MjFlUmRXMlJ2TjVZenVpdXVwMGFRUEs5Skl6V2FLeElSSWZHOTZzSWh4RTVCVnJ5M1FCTXBuZ0FGa1NraUZzdTRYUkg4NmhwUmU0MXVCM3JFZUF0ekpLY293b3dPRXhDZjZFaV9HQmYxdmwzbDJyNVNad2dodmtCLVdxaU9lbGw4QVdOZWYtVS1kNE1PYUJXcVZqMlRlMFltOWUyNk5zYjJSMzVfTm1nVEtVeUlyTEk2eDVTZDBwTGhSOHpHTEM0eDZCSjQ3YV9vb3I2dXhzejUxRkRxNWhtaEVCTWQwOG5Eb2Y0MzBROTRlU0tfcUx4VW9ZVGVabXVNa3lpMTJyTEU5enkwX3RFTTl6VVB3VDVUNVI4bkotOWh5Mg?oc=5",
+    "time": "2026-11-24T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Gold, Copper, Zinc, Aluminium: Morgan Stanley's outlook on key metals",
+    "source": "Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHF1cktFNFhFM3NQbVBHaFZCdDJvX2g4ekJXQnFNRWFmcFhSSFpsYW8tdzRrQVBzeUJzQW1kRnlSY2puWXdnbUVzS0UtYTFxTDg3MXNpdkpRVm1raXp1ZTQ2TDlDdHFXcVM3dEt3RzF4c2tuRG9HT24xeWpMQWZiZ3hyb21xZ21KQkVtODN2OHVEN3laTU5mMThudlQweG5DSjA5QjhVWV9ZTWVNQWRUM1JMcjhqU0FJQTM1aVkybTRKLURNYW1FM2ZOaEnSAdIBQVVfeXFMUFBtT25nYzZIcUprRkJYSW9OLWRyLXhHQW5XRHZWNWNpQ05FZ1kxY2pSaUl0XzRnM0w5VG1ScWREdHdpUkxya25jZ0Q4aWlSNFptQUlGWWJJbVRmV19VM1duSEpJQmRRZUN2ZFBiUjNjaHlfbnNhc0hpbzhieDNQdG4yNlpCYW1yVGNHVVFMQURXU09fdDRNVk1JQXlPcVpsVDk5cHkzemRZREt1R3ZPcGZyblFGRktNV3BaNFRRaE5GdnRSN1h3bWhDOFAwTlJSV3hB?oc=5",
+    "time": "2026-11-23T15:00+07:00",
+    "lang": "en"
+   },
+   {
+    "title": "Hindustan Zinc Share Price Target at Rs 600: Motilal Oswal Stock Research",
+    "source": "TopNews",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX2lnZmRXOW5aUENVZ19vb2dXb0l0Y0t2Z3FBUHdXVEZSU2RIQmF2OGtyQ1ZpZkVQZzVDZ01zTm8wRTI5WXp3b3NTQ0tpamd3UlE4UFNGZ2tRalJFc3NfSEhuR1JJalhHYkhKZktlZkVPOW1KcEd3Rk5UQ2lKbExJNG1pckRRbl9GOU1Iak5aTUpDQW1zYVNLOUs3cU8?oc=5",
+    "time": "2026-11-23T15:00+07:00",
+    "lang": "en"
+   }
+  ]
+ }
+}

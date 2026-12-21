@@ -1,6 +1,7 @@
 'use client';
 
 import { KeyboardEvent, MouseEvent, useEffect, useRef, useState } from 'react';
+import MarketDashboard from './thi-truong/market-dashboard';
 import WorkspaceV2 from './workspace-v2';
 import MonthlyReportTool from './tong-hop-lenh/monthly-tool';
 import WeeklyReportTool from './bao-cao-tuan/weekly-tool';
@@ -10,9 +11,10 @@ import type { TradeRecord } from './lib/excel-report';
 import './unified-tab-fix.css';
 import './prompt-nav.css';
 
-export type UnifiedTabId = 'doc-anh' | 'tong-hop-lenh' | 'bao-cao-tuan' | 'tin-tuc' | 'prompt';
+export type UnifiedTabId = 'thi-truong' | 'doc-anh' | 'tong-hop-lenh' | 'bao-cao-tuan' | 'tin-tuc' | 'prompt';
 
 const TABS: Array<{ id: UnifiedTabId; label: string }> = [
+  { id: 'thi-truong', label: 'Thị trường' },
   { id: 'doc-anh', label: 'Đọc ảnh' },
   { id: 'tong-hop-lenh', label: 'Tổng hợp lệnh' },
   { id: 'bao-cao-tuan', label: 'Báo cáo tuần' },
@@ -31,7 +33,8 @@ function tabFromLocation(fallback: UnifiedTabId): UnifiedTabId {
   return TABS.some((tab) => tab.id === value) ? value as UnifiedTabId : fallback;
 }
 
-export default function UnifiedDashboardWithPrompts({ initialTab = 'doc-anh' }: { initialTab?: UnifiedTabId }) {
+export default function UnifiedDashboardWithPrompts({ initialTab = 'thi-truong' }: { initialTab?: UnifiedTabId }) {
+  const newsDate = useRef<((date: string) => void) | null>(null);
   const [activeTab, setActiveTab] = useState<UnifiedTabId>(initialTab);
   const tabRefs = useRef<Array<HTMLAnchorElement | null>>([]);
   const [aggregatedTrades, setAggregatedTrades] = useState<TradeRecord[]>([]);
@@ -54,6 +57,7 @@ export default function UnifiedDashboardWithPrompts({ initialTab = 'doc-anh' }: 
   };
 
   const handleTabClick = (event: MouseEvent<HTMLAnchorElement>, tabId: UnifiedTabId) => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     selectTab(tabId);
   };
@@ -76,12 +80,12 @@ export default function UnifiedDashboardWithPrompts({ initialTab = 'doc-anh' }: 
     <div className="unified-app">
       <header className="unified-header">
         <div className="unified-header-inner">
-          <button className="unified-brand" type="button" onClick={() => selectTab('doc-anh')}>
+          <button className="unified-brand" type="button" onClick={() => selectTab('thi-truong')}>
             <span className="unified-brand-mark" aria-hidden="true">S</span>
             <span><strong>SIM Report</strong><small>Stavian Industrial Metal</small></span>
           </button>
 
-          <nav className="unified-tablist unified-tablist-five" role="tablist" aria-label="Công cụ SIM Report">
+          <nav className="unified-tablist sim-tools" role="tablist" aria-label="Công cụ SIM Report">
             {TABS.map((tab, index) => {
               const selected = activeTab === tab.id;
               return (
@@ -114,6 +118,12 @@ export default function UnifiedDashboardWithPrompts({ initialTab = 'doc-anh' }: 
         </div>
       </header>
 
+      <section id="panel-thi-truong" className="unified-panel" role="tabpanel" aria-labelledby="tab-thi-truong" hidden={activeTab !== 'thi-truong'}>
+        <MarketDashboard onAnalyse={(date) => {
+          newsDate.current?.(date);
+          selectTab('tin-tuc');
+        }} />
+      </section>
       <section id="panel-doc-anh" className="unified-panel unified-panel-image" role="tabpanel" aria-labelledby="tab-doc-anh" hidden={activeTab !== 'doc-anh'}>
         <WorkspaceV2 />
       </section>
@@ -134,7 +144,7 @@ export default function UnifiedDashboardWithPrompts({ initialTab = 'doc-anh' }: 
         />
       </section>
       <section id="panel-tin-tuc" className="unified-panel unified-panel-news" role="tabpanel" aria-labelledby="tab-tin-tuc" hidden={activeTab !== 'tin-tuc'}>
-        <NewsTool onOpenSettings={() => selectTab('doc-anh')} />
+        <NewsTool dateRef={newsDate} onOpenSettings={() => selectTab('doc-anh')} />
       </section>
       <section id="panel-prompt" className="unified-panel unified-panel-prompts" role="tabpanel" aria-labelledby="tab-prompt" hidden={activeTab !== 'prompt'}>
         <PromptLibrary />

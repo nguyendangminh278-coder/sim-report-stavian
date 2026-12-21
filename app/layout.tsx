@@ -17,9 +17,9 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'SIM Report — Đọc ảnh giao dịch LME',
+  title: 'SIM Report | Thị trường kim loại và báo cáo giao dịch LME',
   description:
-    'Công cụ AI đọc ảnh vị thế và hạch toán LME, chuẩn hóa dữ liệu để đối soát và copy vào Google Sheet.',
+    'Theo dõi giá, tồn kho và tin tức đồng, nhôm, kẽm. Đọc ảnh giao dịch bằng AI, tổng hợp lệnh và lập báo cáo LME.',
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

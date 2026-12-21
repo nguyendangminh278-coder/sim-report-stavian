@@ -1,24 +1,19 @@
-.unified-tablist.unified-tablist-five {
-  grid-template-columns: repeat(5, max-content);
+.unified-tablist.sim-tools { grid-template-columns: repeat(6,max-content); }
+@media(max-width: 1260px) {
+  .sim-tools .unified-tab { padding: 0 10px; }
 }
-
-@media (max-width: 900px) {
-  .unified-tablist.unified-tablist-five {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-  }
+@media(max-width: 1100px) {
+  .unified-header .unified-header-inner { grid-template-columns: auto 1fr; gap: 8px 16px; }
+  .unified-tablist.sim-tools { grid-column: 1/-1; grid-row: 2; grid-template-columns: repeat(6,minmax(0,1fr)); }
 }
-
-@media (max-width: 560px) {
-  .unified-tablist.unified-tablist-five {
-    grid-template-columns: repeat(5, max-content);
-    overflow-x: auto;
-    overscroll-behavior-inline: contain;
-    scrollbar-width: thin;
-  }
-
-  .unified-tablist-five .unified-tab {
-    min-width: 88px;
-    padding: 0 9px;
-    font-size: 10px;
-  }
+@media(max-width: 760px) {
+  .unified-tablist.sim-tools { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .sim-tools .unified-tab { font-size: 11px; min-height: 35px; padding: 0 3px; }
+}
+@media(max-width: 560px) {
+  .unified-header .unified-header-inner { display: block; }
+  .unified-header .unified-brand { display: flex; margin: 0 0 7px 4px; }
+  .unified-header .unified-brand-mark { width: 29px; height: 29px; border-radius: 8px; }
+  .unified-header .unified-account { display: none; }
+  .sim-tools .unified-tab { font-size: clamp(9px,2.7vw,11px); }
 }

@@ -1,6 +1,6 @@
 'use client';
 
-import { ReactNode, useState } from 'react';
+import { ReactNode, type Ref, useImperativeHandle, useState } from 'react';
 import {
   generateDailyNewsReport,
   generateLatestReutersUpdate,
@@ -197,7 +197,7 @@ function ResultPanel({ result, onCopy }: { result: GroundedNewsResult; onCopy: (
   );
 }
 
-export default function NewsTool({ onOpenSettings }: { onOpenSettings: () => void }) {
+export default function NewsTool({ onOpenSettings, dateRef }: { onOpenSettings: () => void; dateRef?: Ref<(date: string) => void> }) {
   const today = bangkokIsoDate();
   const [fromDate, setFromDate] = useState(previousIsoDate(today));
   const [toDate, setToDate] = useState(today);
@@ -206,6 +206,12 @@ export default function NewsTool({ onOpenSettings }: { onOpenSettings: () => voi
   const [result, setResult] = useState<GroundedNewsResult | null>(null);
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
+
+  useImperativeHandle(dateRef, () => (date: string) => {
+    setFromDate(date);
+    setToDate(date);
+    setError('');
+  }, []);
 
   const runDailyReport = async () => {
     setError('');
