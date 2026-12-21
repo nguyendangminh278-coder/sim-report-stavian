@@ -47,7 +47,7 @@ function Trend({ series, code }: { series: Day[]; code: Metal }) {
   );
 }
 
-function Board({ data, onAnalyse }: { data: Market; onAnalyse: (date: string) => void }) {
+function Board({ data, onAnalyse, onBulletins }: { data: Market; onBulletins: () => void; onAnalyse: (date: string) => void }) {
   const dates = sessionDates(data);
   const [selected, setSelected] = useState('');
   const [range, setRange] = useState(30);
@@ -102,9 +102,12 @@ function Board({ data, onAnalyse }: { data: Market; onAnalyse: (date: string) =>
       <section className="mk-news">
         <div className="mk-bar">
           <h2>{selected ? 'Tin đến ' + dateLabel(date) : 'Tin thị trường mới nhất'}</h2>
-          <div className="mk-toggle" role="group" aria-label="Lọc tin theo kim loại">
+          <div className="mk-news-controls">
+            <button className="mk-archive-link" type="button" onClick={onBulletins}>Bản tin phân tích 06–08/2026 →</button>
+            <div className="mk-toggle" role="group" aria-label="Lọc tin theo kim loại">
             {(['all', ...codes] as const).map(m => <button key={m} type="button" aria-pressed={filter === m}
               onClick={() => { setFilter(m); setLimit(6); }}>{m === 'all' ? 'Tất cả' : metals[m]}</button>)}
+          </div>
           </div>
         </div>
         {news.slice(0, limit).map(item =>
@@ -123,7 +126,7 @@ function Board({ data, onAnalyse }: { data: Market; onAnalyse: (date: string) =>
   );
 }
 
-export default function MarketDashboard({ onAnalyse }: { onAnalyse: (date: string) => void }) {
+export default function MarketDashboard({ onAnalyse, onBulletins }: { onBulletins: () => void; onAnalyse: (date: string) => void }) {
   const [data, setData] = useState<Market | null>(null);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
@@ -144,7 +147,7 @@ export default function MarketDashboard({ onAnalyse }: { onAnalyse: (date: strin
 
   return (
     <main className="market-board">
-      {data ? <Board data={data} onAnalyse={onAnalyse} /> : failed ?
+      {data ? <Board data={data} onAnalyse={onAnalyse} onBulletins={onBulletins} /> : failed ?
         <p role="alert">Chưa tải được dữ liệu thị trường. <button type="button" onClick={() => { setFailed(false); setAttempt(n => n + 1); }}>Thử lại</button></p>
         : <p role="status">Đang tải dữ liệu thị trường…</p>}
     </main>

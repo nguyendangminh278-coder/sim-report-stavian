@@ -81,3 +81,7 @@
   .mk-toggle button { padding: 8px 7px; }
   .mk-tags { max-width: 55px; }
 }
+
+.mk-news-controls { display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+.mk-archive-link { background:transparent; padding:5px 0; border:0; }
+.mk-archive-link:hover { text-decoration:underline; }

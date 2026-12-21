@@ -1,6 +1,7 @@
 'use client';
 
 import { KeyboardEvent, MouseEvent, useEffect, useRef, useState } from 'react';
+import Bulletins from './ban-tin/bulletins';
 import MarketDashboard from './thi-truong/market-dashboard';
 import WorkspaceV2 from './workspace-v2';
 import MonthlyReportTool from './tong-hop-lenh/monthly-tool';
@@ -11,15 +12,16 @@ import type { TradeRecord } from './lib/excel-report';
 import './unified-tab-fix.css';
 import './prompt-nav.css';
 
-export type UnifiedTabId = 'thi-truong' | 'doc-anh' | 'tong-hop-lenh' | 'bao-cao-tuan' | 'tin-tuc' | 'prompt';
+export type UnifiedTabId = 'thi-truong' | 'ban-tin' | 'doc-anh' | 'tong-hop-lenh' | 'bao-cao-tuan' | 'tin-tuc' | 'prompt';
 
 const TABS: Array<{ id: UnifiedTabId; label: string }> = [
   { id: 'thi-truong', label: 'Thị trường' },
+  { id: 'ban-tin', label: 'Bản tin' },
   { id: 'doc-anh', label: 'Đọc ảnh' },
   { id: 'tong-hop-lenh', label: 'Tổng hợp lệnh' },
   { id: 'bao-cao-tuan', label: 'Báo cáo tuần' },
   { id: 'tin-tuc', label: 'Tin tức AI' },
-  { id: 'prompt', label: 'Câu lệnh Prompt' },
+  { id: 'prompt', label: 'Prompt' },
 ];
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
@@ -119,10 +121,13 @@ export default function UnifiedDashboardWithPrompts({ initialTab = 'thi-truong' 
       </header>
 
       <section id="panel-thi-truong" className="unified-panel" role="tabpanel" aria-labelledby="tab-thi-truong" hidden={activeTab !== 'thi-truong'}>
-        <MarketDashboard onAnalyse={(date) => {
+        <MarketDashboard onBulletins={() => selectTab('ban-tin')} onAnalyse={(date) => {
           newsDate.current?.(date);
           selectTab('tin-tuc');
         }} />
+      </section>
+      <section id="panel-ban-tin" className="unified-panel" role="tabpanel" aria-labelledby="tab-ban-tin" hidden={activeTab !== 'ban-tin'}>
+        <Bulletins active={activeTab === 'ban-tin'} />
       </section>
       <section id="panel-doc-anh" className="unified-panel unified-panel-image" role="tabpanel" aria-labelledby="tab-doc-anh" hidden={activeTab !== 'doc-anh'}>
         <WorkspaceV2 />
